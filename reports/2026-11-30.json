@@ -138,9 +138,9 @@
             "reason": "ST excluded"
           },
           {
-            "code": "688535",
-            "name": "华海诚科",
-            "reason": "incomplete seat rows: sell"
+            "code": "688066",
+            "name": "*ST航图",
+            "reason": "ST excluded"
           },
           {
             "code": "900925",
@@ -458,8 +458,8 @@
             "name": "好当家",
             "close": 4.18,
             "gain_pct": 10,
-            "trade_id": "100455028",
-            "disclosure_reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
+            "trade_id": "100455039",
+            "disclosure_reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券",
             "qualifying_amount_yuan": null,
             "reason": "no_qualifying_institution_buy"
           },
@@ -469,8 +469,8 @@
             "name": "好当家",
             "close": 4.18,
             "gain_pct": 10,
-            "trade_id": "100455039",
-            "disclosure_reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券",
+            "trade_id": "100455028",
+            "disclosure_reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
             "qualifying_amount_yuan": null,
             "reason": "no_qualifying_institution_buy"
           },
@@ -726,12 +726,12 @@
           },
           {
             "date": "2026-11-30",
-            "code": "688629",
-            "name": "华丰科技",
-            "close": 133.2,
+            "code": "688535",
+            "name": "华海诚科",
+            "close": 94.02,
             "gain_pct": 20,
-            "trade_id": "100454911",
-            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
+            "trade_id": "100454913",
+            "disclosure_reason": "有价格涨跌幅限制的连续3个交易日内收盘价格涨幅偏离值累计达到30%的证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -743,6 +743,17 @@
             "gain_pct": 20,
             "trade_id": "100454919",
             "disclosure_reason": "有价格涨跌幅限制的连续3个交易日内收盘价格涨幅偏离值累计达到30%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-11-30",
+            "code": "688629",
+            "name": "华丰科技",
+            "close": 133.2,
+            "gain_pct": 20,
+            "trade_id": "100454911",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -791,23 +802,17 @@
             "reason": "no_qualifying_institution_buy"
           }
         ],
-        "data_gaps": [
-          {
-            "code": "688535",
-            "name": "华海诚科",
-            "reason": "incomplete seat rows: sell"
-          }
-        ],
+        "data_gaps": [],
         "source_counts": {
-          "overview": 94,
-          "buy": 493,
-          "sell": 495
+          "overview": 96,
+          "buy": 503,
+          "sell": 505
         },
         "disclosure_note": "两次快照一致不代表交易所当天全部披露已完成",
         "n3_error": null
       },
       "error": null,
-      "provisional": true
+      "provisional": false
     },
     "n3": {
       "candidates": [],
@@ -2007,9 +2012,6 @@
       "provisional": false
     }
   },
-  "updated_at": "2026-11-30T17:14:58.852197+08:00",
-  "data_gaps": [
-    "龙虎榜机构席位：部分数据待核验，候选暂定",
-    "龙虎榜 688535 华海诚科：incomplete seat rows: sell"
-  ]
+  "updated_at": "2026-12-01T06:25:17.624833+08:00",
+  "data_gaps": []
 }
