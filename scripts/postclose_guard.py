@@ -9,7 +9,7 @@ KEYS = ('lh', 'n3', 'v3', 's2', 'bf', 'fb')
 
 def needs_scan(now, plan, book):
     now = now.astimezone(ZoneInfo('Asia/Shanghai'))
-    if now.weekday() >= 5 or now.time() < dt.time(16, 45):
+    if now.weekday() >= 5 or now.time() < dt.time(17, 10):
         return False
     day = now.date().isoformat()
     if not plan or plan.get('date') != day or book.get('last_session') != day:
@@ -19,7 +19,7 @@ def needs_scan(now, plan, book):
         if stamp.tzinfo is None:
             return True
         stamp = stamp.astimezone(ZoneInfo('Asia/Shanghai'))
-        if stamp.date() != now.date() or stamp.time() < dt.time(16, 45):
+        if stamp.date() != now.date() or stamp.time() < dt.time(17, 10):
             return True
     except (KeyError, TypeError, ValueError):
         return True

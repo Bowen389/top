@@ -8,7 +8,7 @@ env:
   WATCHDOG_GLOBS   必填。逗号分隔的相对 glob，{D} 替换为 YYYY-MM-DD；任一命中即视为"已产出"。
   WATCHDOG_ROOT    仓库根目录，默认当前目录。
   WATCHDOG_DATE    覆盖待检查日期（测试/手工回溯用）。
-  WATCHDOG_AFTER   盘后判定门限，北京时间 HH:MM，默认 16:45。
+  WATCHDOG_AFTER   盘后判定门限，北京时间 HH:MM，默认 17:10。
   WATCHDOG_OPEN    开盘前恢复窗上沿，北京时间 HH:MM，默认 09:25。
 
 stdout 一行 JSON；退出码 0=已产出/无需补跑，10=缺失需补跑，20=不在判定窗口，2=配置错误。
@@ -60,7 +60,7 @@ def main():
         day, mode = dt.date.fromisoformat(override), "manual"
     else:
         day, mode = target_day(now,
-                              hhmm(os.environ.get("WATCHDOG_AFTER"), dt.time(16, 45)),
+                              hhmm(os.environ.get("WATCHDOG_AFTER"), dt.time(17, 10)),
                               hhmm(os.environ.get("WATCHDOG_OPEN"), dt.time(9, 25)))
         if mode is None:
             print(json.dumps({"date": None, "missing": False, "note": "not-in-window"}, ensure_ascii=False))

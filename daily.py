@@ -153,8 +153,12 @@ def dragon_scans(day, previous, add):
         for key in ("lh", "n3"):
             add(key, error=str(exc))
         return
+    gaps = [r for r in skipped if r["reason"] not in ("outside 0/6 code scope", "ST excluded")]
+    disclosure_meta = {"isolated_rows": skipped, "seat_audit": audit,
+                       "data_gaps": gaps, "source_counts": {k: len(v) for k, v in confirmed.items()},
+                       "disclosure_note": "两次快照一致不代表交易所当天全部披露已完成"}
     if not rows:
-        add("lh", [], meta={"isolated_rows": skipped, "seat_audit": audit})
+        add("lh", [], meta=disclosure_meta, provisional=bool(gaps))
         add("n3", [])
         return
     n3_error = None
@@ -175,7 +179,7 @@ def dragon_scans(day, previous, add):
                          "涨幅位于[7%, 9%)" if 7 <= base[code]["gain_pct"] < 9 else
                          "换手率未超过10%")
         row["volume_tag"] = "待核验"
-    add("lh", rows, meta={"isolated_rows": skipped, "seat_audit": audit, "n3_error": n3_error},
+    add("lh", rows, meta={**disclosure_meta, "n3_error": n3_error},
         provisional=True)
     # Existing N3 positions continue to settle. New candidates enter only the base flow.
     add("n3", [])
@@ -217,7 +221,7 @@ def add_volume_tags(section, days, package):
         row["volume_ratio_20"], row["low_multiple_120"] = float(ratio), float(multiple)
         rejected = [label for failed, label in [(ratio >= 3, "量比≥3"), (multiple >= 4, "低点倍数≥4")] if failed]
         row["volume_tag"] = "未通过：" + "、".join(rejected) if rejected else "符合量价"
-    section["provisional"] = bool(section["meta"].get("n3_error")) or any(
+    section["provisional"] = bool(section["meta"].get("data_gaps") or section["meta"].get("n3_error")) or any(
         row["volume_tag"].startswith("待核验") for row in rows)
 
 
@@ -303,6 +307,19 @@ def publish(plan, book, note):
     day = plan["date"]
     lines = [f"# {day} 盘后策略预案", "", f"次一交易日：{plan['next_session']}。{note}", "",
              "买点均为条件计划。逐笔成交为模拟。", ""]
+    gaps = []
+    for key, section in plan["strategies"].items():
+        meta = section.get("meta", {})
+        if section.get("error") or section.get("retry_error"):
+            gaps.append(f"{STRATEGIES[key][0]}：{section.get('error') or section['retry_error']}")
+        elif section.get("provisional"):
+            gaps.append(f"{STRATEGIES[key][0]}：部分数据待核验，候选暂定")
+        for row in meta.get("data_gaps", []):
+            gaps.append(f"龙虎榜 {row['code']} {row.get('name', '')}：{row['reason']}")
+    plan["data_gaps"] = gaps
+    lines += ["## 数据完整性", "", f"扫描时间：{plan['updated_at']}。"]
+    lines += [f"- {item}" for item in gaps] if gaps else ["当前检查未发现数据缺口。"]
+    lines += ["龙虎榜两次快照一致不代表全天披露已完成；后续定时补扫待核验项。", ""]
     for key in ("lh", "v3", "s2", "bf", "fb"):
         name, rule = STRATEGIES[key]
         section = plan["strategies"][key]
@@ -336,6 +353,9 @@ def publish(plan, book, note):
 
 def main():
     now = dt.datetime.now(ZoneInfo("Asia/Shanghai"))
+    if dt.time(15, 5) <= now.time() < dt.time(17, 10):
+        print("等待北京时间17:10后开始盘后扫描")
+        return
     retry_only = "--retry-missing" in sys.argv
     from exchange_calendars import get_calendar
     cal = get_calendar("XSHG")
@@ -348,6 +368,16 @@ def main():
     next_session = cal.next_session(day).date().isoformat()
     plan = read(REPORTS / f"{day}.json", dict(date=day, next_session=next_session,
                                              strategies={}))
+    early_report = False
+    try:
+        stamp = dt.datetime.fromisoformat(plan["updated_at"]).astimezone(ZoneInfo("Asia/Shanghai"))
+        early_report = stamp.date().isoformat() != day or stamp.time() < dt.time(17, 10)
+    except (KeyError, TypeError, ValueError):
+        early_report = True
+    if early_report:
+        for key in ("lh", "n3"):
+            if key in plan["strategies"]:
+                plan["strategies"][key]["provisional"] = True
     plan["updated_at"] = now.isoformat()
 
     def needs(key):
