@@ -221,8 +221,8 @@
             "name": "冰山冷热",
             "close": 14.38,
             "gain_pct": -10.0125,
-            "trade_id": "100455436",
-            "disclosure_reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券",
+            "trade_id": "100455407",
+            "disclosure_reason": "日跌幅偏离值达到7%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -232,8 +232,8 @@
             "name": "冰山冷热",
             "close": 14.38,
             "gain_pct": -10.0125,
-            "trade_id": "100455407",
-            "disclosure_reason": "日跌幅偏离值达到7%的前5只证券",
+            "trade_id": "100455436",
+            "disclosure_reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -423,8 +423,8 @@
             "name": "光迅科技",
             "close": 105.34,
             "gain_pct": 10.0042,
-            "trade_id": "100455434",
-            "disclosure_reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+            "trade_id": "100455431",
+            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -434,8 +434,8 @@
             "name": "光迅科技",
             "close": 105.34,
             "gain_pct": 10.0042,
-            "trade_id": "100455431",
-            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
+            "trade_id": "100455434",
+            "disclosure_reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -588,8 +588,8 @@
             "name": "宁科生物",
             "close": 3.05,
             "gain_pct": 10.1083,
-            "trade_id": "100456063",
-            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
+            "trade_id": "100456083",
+            "disclosure_reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
             "qualifying_amount_yuan": null,
             "reason": "no_qualifying_institution_buy"
           },
@@ -599,8 +599,8 @@
             "name": "宁科生物",
             "close": 3.05,
             "gain_pct": 10.1083,
-            "trade_id": "100456083",
-            "disclosure_reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
+            "trade_id": "100456063",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
             "qualifying_amount_yuan": null,
             "reason": "no_qualifying_institution_buy"
           },
@@ -948,8 +948,8 @@
             "name": "三未信安",
             "close": 31.8,
             "gain_pct": 17.9525,
-            "trade_id": "100456086",
-            "disclosure_reason": "有价格涨跌幅限制的连续3个交易日内收盘价格涨幅偏离值累计达到30%的证券",
+            "trade_id": "100456062",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
             "qualifying_amount_yuan": null,
             "reason": "no_qualifying_institution_buy"
           },
@@ -959,8 +959,8 @@
             "name": "三未信安",
             "close": 31.8,
             "gain_pct": 17.9525,
-            "trade_id": "100456062",
-            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
+            "trade_id": "100456086",
+            "disclosure_reason": "有价格涨跌幅限制的连续3个交易日内收盘价格涨幅偏离值累计达到30%的证券",
             "qualifying_amount_yuan": null,
             "reason": "no_qualifying_institution_buy"
           },
@@ -2186,6 +2186,6 @@
       "provisional": false
     }
   },
-  "updated_at": "2026-12-02T00:30:41.607339+08:00",
+  "updated_at": "2026-12-02T14:49:16.084267+08:00",
   "data_gaps": []
 }
