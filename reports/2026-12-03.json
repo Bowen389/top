@@ -56,11 +56,6 @@
             "reason": "ST excluded"
           },
           {
-            "code": "002122",
-            "name": "汇洲智能",
-            "reason": "incomplete seat rows: buy"
-          },
-          {
             "code": "200488",
             "name": "ST晨鸣B",
             "reason": "outside 0/6 code scope"
@@ -257,8 +252,8 @@
             "name": "东方海洋",
             "close": 4.46,
             "gain_pct": -4.7009,
-            "trade_id": "100457517",
-            "disclosure_reason": "日振幅值达到15%的前5只证券",
+            "trade_id": "100457506",
+            "disclosure_reason": "日换手率达到20%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "gain_below_5pct"
           },
@@ -268,8 +263,19 @@
             "name": "东方海洋",
             "close": 4.46,
             "gain_pct": -4.7009,
-            "trade_id": "100457506",
-            "disclosure_reason": "日换手率达到20%的前5只证券",
+            "trade_id": "100457517",
+            "disclosure_reason": "日振幅值达到15%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "gain_below_5pct"
+          },
+          {
+            "date": "2026-12-03",
+            "code": "002122",
+            "name": "汇洲智能",
+            "close": 3.42,
+            "gain_pct": -10,
+            "trade_id": "100457511",
+            "disclosure_reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券",
             "qualifying_amount_yuan": null,
             "reason": "gain_below_5pct"
           },
@@ -356,8 +362,8 @@
             "name": "中京电子",
             "close": 20.13,
             "gain_pct": -10.0134,
-            "trade_id": "100457505",
-            "disclosure_reason": "日换手率达到20%的前5只证券",
+            "trade_id": "100457523",
+            "disclosure_reason": "日跌幅偏离值达到7%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "gain_below_5pct"
           },
@@ -367,8 +373,8 @@
             "name": "中京电子",
             "close": 20.13,
             "gain_pct": -10.0134,
-            "trade_id": "100457523",
-            "disclosure_reason": "日跌幅偏离值达到7%的前5只证券",
+            "trade_id": "100457505",
+            "disclosure_reason": "日换手率达到20%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "gain_below_5pct"
           },
@@ -514,8 +520,8 @@
             "name": "好当家",
             "close": 3.61,
             "gain_pct": -7.6726,
-            "trade_id": "100458155",
-            "disclosure_reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
+            "trade_id": "100458157",
+            "disclosure_reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券",
             "qualifying_amount_yuan": null,
             "reason": "gain_below_5pct"
           },
@@ -525,8 +531,8 @@
             "name": "好当家",
             "close": 3.61,
             "gain_pct": -7.6726,
-            "trade_id": "100458157",
-            "disclosure_reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券",
+            "trade_id": "100458155",
+            "disclosure_reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
             "qualifying_amount_yuan": null,
             "reason": "gain_below_5pct"
           },
@@ -580,8 +586,8 @@
             "name": "杭州解百",
             "close": 7.92,
             "gain_pct": -10,
-            "trade_id": "100458161",
-            "disclosure_reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券",
+            "trade_id": "100458160",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
             "qualifying_amount_yuan": null,
             "reason": "gain_below_5pct"
           },
@@ -591,8 +597,8 @@
             "name": "杭州解百",
             "close": 7.92,
             "gain_pct": -10,
-            "trade_id": "100458160",
-            "disclosure_reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
+            "trade_id": "100458161",
+            "disclosure_reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券",
             "qualifying_amount_yuan": null,
             "reason": "gain_below_5pct"
           },
@@ -657,8 +663,8 @@
             "name": "盛剑科技",
             "close": 35.19,
             "gain_pct": -10,
-            "trade_id": "100458167",
-            "disclosure_reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
+            "trade_id": "100458152",
+            "disclosure_reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
             "qualifying_amount_yuan": null,
             "reason": "gain_below_5pct"
           },
@@ -668,8 +674,8 @@
             "name": "盛剑科技",
             "close": 35.19,
             "gain_pct": -10,
-            "trade_id": "100458152",
-            "disclosure_reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
+            "trade_id": "100458167",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
             "qualifying_amount_yuan": null,
             "reason": "gain_below_5pct"
           },
@@ -771,8 +777,8 @@
             "name": "纬德信息",
             "close": 25.06,
             "gain_pct": 20.0192,
-            "trade_id": "100458034",
-            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
+            "trade_id": "100458031",
+            "disclosure_reason": "有价格涨跌幅限制的连续3个交易日内收盘价格涨幅偏离值累计达到30%的证券",
             "qualifying_amount_yuan": null,
             "reason": "no_qualifying_institution_buy"
           },
@@ -782,8 +788,8 @@
             "name": "纬德信息",
             "close": 25.06,
             "gain_pct": 20.0192,
-            "trade_id": "100458031",
-            "disclosure_reason": "有价格涨跌幅限制的连续3个交易日内收盘价格涨幅偏离值累计达到30%的证券",
+            "trade_id": "100458034",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
             "qualifying_amount_yuan": null,
             "reason": "no_qualifying_institution_buy"
           },
@@ -845,13 +851,7 @@
             "reason": "institution_on_sell_side"
           }
         ],
-        "data_gaps": [
-          {
-            "code": "002122",
-            "name": "汇洲智能",
-            "reason": "incomplete seat rows: buy"
-          }
-        ],
+        "data_gaps": [],
         "source_counts": {
           "overview": 84,
           "buy": 425,
@@ -1722,9 +1722,8 @@
       "provisional": false
     }
   },
-  "updated_at": "2026-12-03T17:24:44.415017+08:00",
+  "updated_at": "2026-12-03T19:24:36.589560+08:00",
   "data_gaps": [
-    "龙虎榜机构席位：部分数据待核验，候选暂定",
-    "龙虎榜 002122 汇洲智能：incomplete seat rows: buy"
+    "龙虎榜机构席位：部分数据待核验，候选暂定"
   ]
 }
