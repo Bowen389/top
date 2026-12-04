@@ -158,8 +158,8 @@
             "name": "华映科技",
             "close": 3.97,
             "gain_pct": 9.9723,
-            "trade_id": "100458479",
-            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
+            "trade_id": "100458443",
+            "disclosure_reason": "日振幅值达到15%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "no_qualifying_institution_buy"
           },
@@ -169,8 +169,8 @@
             "name": "华映科技",
             "close": 3.97,
             "gain_pct": 9.9723,
-            "trade_id": "100458443",
-            "disclosure_reason": "日振幅值达到15%的前5只证券",
+            "trade_id": "100458479",
+            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "no_qualifying_institution_buy"
           },
@@ -268,8 +268,8 @@
             "name": "东方海洋",
             "close": 4.91,
             "gain_pct": 10.0897,
-            "trade_id": "100458477",
-            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
+            "trade_id": "100458476",
+            "disclosure_reason": "日换手率达到20%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -279,8 +279,8 @@
             "name": "东方海洋",
             "close": 4.91,
             "gain_pct": 10.0897,
-            "trade_id": "100458476",
-            "disclosure_reason": "日换手率达到20%的前5只证券",
+            "trade_id": "100458477",
+            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -323,8 +323,8 @@
             "name": "江南化工",
             "close": 7.46,
             "gain_pct": 10.0295,
-            "trade_id": "100458475",
-            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
+            "trade_id": "100458482",
+            "disclosure_reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -334,8 +334,8 @@
             "name": "江南化工",
             "close": 7.46,
             "gain_pct": 10.0295,
-            "trade_id": "100458482",
-            "disclosure_reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+            "trade_id": "100458475",
+            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -367,8 +367,8 @@
             "name": "荣联科技",
             "close": 13.77,
             "gain_pct": 9.2857,
-            "trade_id": "100458473",
-            "disclosure_reason": "日换手率达到20%的前5只证券",
+            "trade_id": "100458449",
+            "disclosure_reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
             "qualifying_amount_yuan": null,
             "reason": "no_qualifying_institution_buy"
           },
@@ -378,8 +378,8 @@
             "name": "荣联科技",
             "close": 13.77,
             "gain_pct": 9.2857,
-            "trade_id": "100458449",
-            "disclosure_reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+            "trade_id": "100458473",
+            "disclosure_reason": "日换手率达到20%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "no_qualifying_institution_buy"
           },
@@ -701,8 +701,8 @@
             "name": "兴图新科",
             "close": 25.22,
             "gain_pct": 19.981,
-            "trade_id": "100458986",
-            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
+            "trade_id": "100458989",
+            "disclosure_reason": "有价格涨跌幅限制的连续3个交易日内收盘价格涨幅偏离值累计达到30%的证券",
             "qualifying_amount_yuan": null,
             "reason": "no_qualifying_institution_buy"
           },
@@ -712,8 +712,8 @@
             "name": "兴图新科",
             "close": 25.22,
             "gain_pct": 19.981,
-            "trade_id": "100458989",
-            "disclosure_reason": "有价格涨跌幅限制的连续3个交易日内收盘价格涨幅偏离值累计达到30%的证券",
+            "trade_id": "100458986",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
             "qualifying_amount_yuan": null,
             "reason": "no_qualifying_institution_buy"
           },
@@ -758,6 +758,17 @@
             "gain_pct": 20.0048,
             "trade_id": "100458990",
             "disclosure_reason": "有价格涨跌幅限制的连续3个交易日内收盘价格涨幅偏离值累计达到30%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "no_qualifying_institution_buy"
+          },
+          {
+            "date": "2026-12-04",
+            "code": "688489",
+            "name": "三未信安",
+            "close": 49.61,
+            "gain_pct": 20.0048,
+            "trade_id": "100459389",
+            "disclosure_reason": "有价格涨跌幅限制的连续10个交易日内收盘价格涨幅偏离值累计达到100%的证券",
             "qualifying_amount_yuan": null,
             "reason": "no_qualifying_institution_buy"
           },
@@ -830,9 +841,9 @@
         ],
         "data_gaps": [],
         "source_counts": {
-          "overview": 86,
-          "buy": 430,
-          "sell": 430
+          "overview": 87,
+          "buy": 435,
+          "sell": 435
         },
         "disclosure_note": "两次快照一致不代表交易所当天全部披露已完成",
         "n3_error": null
@@ -1619,6 +1630,6 @@
       "provisional": false
     }
   },
-  "updated_at": "2026-12-05T01:53:44.704233+08:00",
+  "updated_at": "2026-12-05T02:15:23.528015+08:00",
   "data_gaps": []
 }
