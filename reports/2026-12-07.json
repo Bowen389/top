@@ -1,0 +1,2110 @@
+{
+  "date": "2026-12-07",
+  "next_session": "2026-12-08",
+  "strategies": {
+    "lh": {
+      "candidates": [
+        {
+          "date": "2026-12-07",
+          "code": "603151",
+          "name": "邦基科技",
+          "close": 19.76,
+          "gain_pct": 9.0508,
+          "trade_id": "100459905",
+          "disclosure_reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
+          "qualifying_amount_yuan": 23815378.77,
+          "reason": "institution_buy_sum_gt20m",
+          "n3_tag": "换手率未超过10%",
+          "volume_tag": "符合量价",
+          "volume_ratio_20": 2.1070265849368885,
+          "low_multiple_120": 1.8750776775667202
+        }
+      ],
+      "meta": {
+        "isolated_rows": [
+          {
+            "code": "300044",
+            "name": "*ST赛为",
+            "reason": "outside 0/6 code scope"
+          },
+          {
+            "code": "300050",
+            "name": "世纪鼎利",
+            "reason": "outside 0/6 code scope"
+          },
+          {
+            "code": "300310",
+            "name": "宜通世纪",
+            "reason": "outside 0/6 code scope"
+          },
+          {
+            "code": "300366",
+            "name": "创意信息",
+            "reason": "outside 0/6 code scope"
+          },
+          {
+            "code": "300530",
+            "name": "领湃科技",
+            "reason": "outside 0/6 code scope"
+          },
+          {
+            "code": "300741",
+            "name": "华宝股份",
+            "reason": "outside 0/6 code scope"
+          },
+          {
+            "code": "300946",
+            "name": "恒而达",
+            "reason": "outside 0/6 code scope"
+          },
+          {
+            "code": "301061",
+            "name": "匠心家居",
+            "reason": "outside 0/6 code scope"
+          },
+          {
+            "code": "301209",
+            "name": "联合化学",
+            "reason": "outside 0/6 code scope"
+          },
+          {
+            "code": "301311",
+            "name": "昆船智能",
+            "reason": "outside 0/6 code scope"
+          },
+          {
+            "code": "600053",
+            "name": "*ST九鼎",
+            "reason": "ST excluded"
+          },
+          {
+            "code": "600180",
+            "name": "*ST瑞茂",
+            "reason": "ST excluded"
+          },
+          {
+            "code": "603359",
+            "name": "*ST东珠",
+            "reason": "ST excluded"
+          },
+          {
+            "code": "603377",
+            "name": "ST东时",
+            "reason": "ST excluded"
+          },
+          {
+            "code": "920092",
+            "name": "汉鑫科技",
+            "reason": "outside 0/6 code scope"
+          },
+          {
+            "code": "920196",
+            "name": "南方乳业",
+            "reason": "outside 0/6 code scope"
+          },
+          {
+            "code": "920309",
+            "name": "菊乐股份",
+            "reason": "outside 0/6 code scope"
+          }
+        ],
+        "seat_audit": [
+          {
+            "date": "2026-12-07",
+            "code": "000062",
+            "name": "深圳华强",
+            "close": 29.34,
+            "gain_pct": 10.0112,
+            "trade_id": "100459437",
+            "disclosure_reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "000062",
+            "name": "深圳华强",
+            "close": 29.34,
+            "gain_pct": 10.0112,
+            "trade_id": "100459435",
+            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "000521",
+            "name": "长虹美菱",
+            "close": 5.52,
+            "gain_pct": 9.9602,
+            "trade_id": "100459412",
+            "disclosure_reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "no_qualifying_institution_buy"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "000525",
+            "name": "红太阳",
+            "close": 5.15,
+            "gain_pct": -1.7176,
+            "trade_id": "100459411",
+            "disclosure_reason": "日振幅值达到15%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "gain_below_5pct"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "000530",
+            "name": "冰山冷热",
+            "close": 11.62,
+            "gain_pct": -9.9923,
+            "trade_id": "100459420",
+            "disclosure_reason": "日跌幅偏离值达到7%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "gain_below_5pct"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "000536",
+            "name": "华映科技",
+            "close": 4.37,
+            "gain_pct": 10.0756,
+            "trade_id": "100459415",
+            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "no_qualifying_institution_buy"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "000536",
+            "name": "华映科技",
+            "close": 4.37,
+            "gain_pct": 10.0756,
+            "trade_id": "100459404",
+            "disclosure_reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "no_qualifying_institution_buy"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "000716",
+            "name": "黑芝麻",
+            "close": 5.48,
+            "gain_pct": -10.0164,
+            "trade_id": "100459429",
+            "disclosure_reason": "日跌幅偏离值达到7%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "000786",
+            "name": "北新建材",
+            "close": 16.24,
+            "gain_pct": 10.0271,
+            "trade_id": "100459410",
+            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "000889",
+            "name": "中嘉博创",
+            "close": 3.72,
+            "gain_pct": -8.5995,
+            "trade_id": "100459408",
+            "disclosure_reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "000995",
+            "name": "皇台酒业",
+            "close": 18.2,
+            "gain_pct": 7.438,
+            "trade_id": "100459442",
+            "disclosure_reason": "日换手率达到20%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "002086",
+            "name": "东方海洋",
+            "close": 5.31,
+            "gain_pct": 8.1466,
+            "trade_id": "100459417",
+            "disclosure_reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "002086",
+            "name": "东方海洋",
+            "close": 5.31,
+            "gain_pct": 8.1466,
+            "trade_id": "100459416",
+            "disclosure_reason": "日换手率达到20%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "002104",
+            "name": "恒宝股份",
+            "close": 10.77,
+            "gain_pct": 5.2786,
+            "trade_id": "100459438",
+            "disclosure_reason": "日振幅值达到15%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "no_qualifying_institution_buy"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "002173",
+            "name": "创新医疗",
+            "close": 17.25,
+            "gain_pct": 10.0128,
+            "trade_id": "100459436",
+            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "002197",
+            "name": "证通电子",
+            "close": 10.89,
+            "gain_pct": 7.6087,
+            "trade_id": "100459405",
+            "disclosure_reason": "日振幅值达到15%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "002197",
+            "name": "证通电子",
+            "close": 10.89,
+            "gain_pct": 7.6087,
+            "trade_id": "100459439",
+            "disclosure_reason": "日换手率达到20%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "002222",
+            "name": "福晶科技",
+            "close": 51.8,
+            "gain_pct": -9.9913,
+            "trade_id": "100459413",
+            "disclosure_reason": "日跌幅偏离值达到7%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "002226",
+            "name": "江南化工",
+            "close": 6.71,
+            "gain_pct": -10.0536,
+            "trade_id": "100459406",
+            "disclosure_reason": "日跌幅偏离值达到7%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "002268",
+            "name": "电科网安",
+            "close": 18.6,
+            "gain_pct": 9.9941,
+            "trade_id": "100459441",
+            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "002579",
+            "name": "中京电子",
+            "close": 16.31,
+            "gain_pct": -9.989,
+            "trade_id": "100459430",
+            "disclosure_reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "002579",
+            "name": "中京电子",
+            "close": 16.31,
+            "gain_pct": -9.989,
+            "trade_id": "100459433",
+            "disclosure_reason": "日跌幅偏离值达到7%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "002642",
+            "name": "荣联科技",
+            "close": 13.45,
+            "gain_pct": -2.3239,
+            "trade_id": "100459426",
+            "disclosure_reason": "日换手率达到20%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "002771",
+            "name": "真视通",
+            "close": 16.19,
+            "gain_pct": 4.8575,
+            "trade_id": "100459423",
+            "disclosure_reason": "日换手率达到20%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "gain_below_5pct"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "002855",
+            "name": "捷荣技术",
+            "close": 13.11,
+            "gain_pct": 9.9832,
+            "trade_id": "100459421",
+            "disclosure_reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "002872",
+            "name": "天圣制药",
+            "close": 6.8,
+            "gain_pct": -7.7341,
+            "trade_id": "100459431",
+            "disclosure_reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "gain_below_5pct"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "003029",
+            "name": "吉大正元",
+            "close": 21.89,
+            "gain_pct": 0.0457,
+            "trade_id": "100459425",
+            "disclosure_reason": "日振幅值达到15%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "003040",
+            "name": "楚天龙",
+            "close": 15.22,
+            "gain_pct": 6.0627,
+            "trade_id": "100459427",
+            "disclosure_reason": "日振幅值达到15%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "no_qualifying_institution_buy"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "600059",
+            "name": "古越龙山",
+            "close": 8.64,
+            "gain_pct": 10.0637,
+            "trade_id": "100459911",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "600120",
+            "name": "浙江东方",
+            "close": 4.76,
+            "gain_pct": 3.4783,
+            "trade_id": "100459915",
+            "disclosure_reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "gain_below_5pct"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "600127",
+            "name": "金健米业",
+            "close": 8.59,
+            "gain_pct": -9.2925,
+            "trade_id": "100459899",
+            "disclosure_reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "gain_below_5pct"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "600156",
+            "name": "华升股份",
+            "close": 9.38,
+            "gain_pct": 5.275,
+            "trade_id": "100459912",
+            "disclosure_reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "no_qualifying_institution_buy"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "600235",
+            "name": "民丰特纸",
+            "close": 5.67,
+            "gain_pct": 10.0971,
+            "trade_id": "100459908",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "600280",
+            "name": "中央商场",
+            "close": 3.18,
+            "gain_pct": 10.0346,
+            "trade_id": "100459895",
+            "disclosure_reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "no_qualifying_institution_buy"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "600371",
+            "name": "万向德农",
+            "close": 14.02,
+            "gain_pct": 5.3343,
+            "trade_id": "100459910",
+            "disclosure_reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "no_qualifying_institution_buy"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "600371",
+            "name": "万向德农",
+            "close": 14.02,
+            "gain_pct": 5.3343,
+            "trade_id": "100459902",
+            "disclosure_reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "no_qualifying_institution_buy"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "600381",
+            "name": "青海春天",
+            "close": 5.89,
+            "gain_pct": 8.4715,
+            "trade_id": "100459876",
+            "disclosure_reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "no_qualifying_institution_buy"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "600410",
+            "name": "华胜天成",
+            "close": 28.49,
+            "gain_pct": 3.6,
+            "trade_id": "100459879",
+            "disclosure_reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "gain_below_5pct"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "600467",
+            "name": "好当家",
+            "close": 2.98,
+            "gain_pct": -9.9698,
+            "trade_id": "100459882",
+            "disclosure_reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "gain_below_5pct"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "600715",
+            "name": "文投控股",
+            "close": 2.06,
+            "gain_pct": -7.6233,
+            "trade_id": "100459891",
+            "disclosure_reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "gain_below_5pct"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "600722",
+            "name": "金牛化工",
+            "close": 12.87,
+            "gain_pct": -10,
+            "trade_id": "100459890",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "gain_below_5pct"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "600825",
+            "name": "新华传媒",
+            "close": 9.4,
+            "gain_pct": -5.9059,
+            "trade_id": "100459887",
+            "disclosure_reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "gain_below_5pct"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "601778",
+            "name": "晶科科技",
+            "close": 2.96,
+            "gain_pct": 10.0372,
+            "trade_id": "100459904",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "no_qualifying_institution_buy"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "603030",
+            "name": "全筑股份",
+            "close": 2.83,
+            "gain_pct": -9.5847,
+            "trade_id": "100459906",
+            "disclosure_reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "gain_below_5pct"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "603038",
+            "name": "华立股份",
+            "close": 14.37,
+            "gain_pct": 10.0306,
+            "trade_id": "100459884",
+            "disclosure_reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "no_qualifying_institution_buy"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "603151",
+            "name": "邦基科技",
+            "close": 19.76,
+            "gain_pct": 9.0508,
+            "trade_id": "100459905",
+            "disclosure_reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
+            "qualifying_amount_yuan": 23815378.77,
+            "reason": "institution_buy_sum_gt20m",
+            "n3_tag": "换手率未超过10%",
+            "volume_tag": "符合量价",
+            "volume_ratio_20": 2.1070265849368885,
+            "low_multiple_120": 1.8750776775667202
+          },
+          {
+            "date": "2026-12-07",
+            "code": "603169",
+            "name": "兰石重装",
+            "close": 5.5,
+            "gain_pct": -3.5088,
+            "trade_id": "100459914",
+            "disclosure_reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "gain_below_5pct"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "603324",
+            "name": "盛剑科技",
+            "close": 28.5,
+            "gain_pct": -10.0095,
+            "trade_id": "100459900",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "gain_below_5pct"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "603324",
+            "name": "盛剑科技",
+            "close": 28.5,
+            "gain_pct": -10.0095,
+            "trade_id": "100459901",
+            "disclosure_reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "gain_below_5pct"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "603358",
+            "name": "华达科技",
+            "close": 15.62,
+            "gain_pct": -10.023,
+            "trade_id": "100459886",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "603366",
+            "name": "日出东方",
+            "close": 8.37,
+            "gain_pct": -10,
+            "trade_id": "100459880",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "603708",
+            "name": "家家悦",
+            "close": 11.06,
+            "gain_pct": 10.0498,
+            "trade_id": "100459909",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "no_qualifying_institution_buy"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "603838",
+            "name": "四通股份",
+            "close": 14.15,
+            "gain_pct": 10.0311,
+            "trade_id": "100459889",
+            "disclosure_reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "no_qualifying_institution_buy"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "603919",
+            "name": "金徽酒",
+            "close": 18.92,
+            "gain_pct": 10,
+            "trade_id": "100459888",
+            "disclosure_reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "603960",
+            "name": "克来机电",
+            "close": 16.52,
+            "gain_pct": -9.9728,
+            "trade_id": "100459881",
+            "disclosure_reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "gain_below_5pct"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "605018",
+            "name": "长华集团",
+            "close": 11.75,
+            "gain_pct": -10.0306,
+            "trade_id": "100459897",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "gain_below_5pct"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "605289",
+            "name": "罗曼股份",
+            "close": 53.91,
+            "gain_pct": -8.7817,
+            "trade_id": "100459893",
+            "disclosure_reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "gain_below_5pct"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "688027",
+            "name": "国盾量子",
+            "close": 361.2,
+            "gain_pct": -17.0608,
+            "trade_id": "100459892",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格跌幅达到15%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "688059",
+            "name": "华锐精密",
+            "close": 72.44,
+            "gain_pct": -20,
+            "trade_id": "100459903",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格跌幅达到15%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "688081",
+            "name": "兴图新科",
+            "close": 28.52,
+            "gain_pct": 13.0849,
+            "trade_id": "100459894",
+            "disclosure_reason": "有价格涨跌幅限制的日价格振幅达到30%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "688371",
+            "name": "菲沃泰",
+            "close": 19.39,
+            "gain_pct": -16.7811,
+            "trade_id": "100459907",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格跌幅达到15%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "688502",
+            "name": "茂莱光学",
+            "close": 453,
+            "gain_pct": -18.961,
+            "trade_id": "100459883",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格跌幅达到15%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-07",
+            "code": "688828",
+            "name": "国仪公司",
+            "close": 63.26,
+            "gain_pct": -16.223,
+            "trade_id": "100459885",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格跌幅达到15%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          }
+        ],
+        "data_gaps": [],
+        "source_counts": {
+          "overview": 83,
+          "buy": 415,
+          "sell": 415
+        },
+        "disclosure_note": "两次快照一致不代表交易所当天全部披露已完成",
+        "n3_error": null
+      },
+      "error": null,
+      "provisional": false
+    },
+    "n3": {
+      "candidates": [],
+      "meta": {},
+      "error": null,
+      "provisional": false
+    },
+    "v3": {
+      "candidates": [],
+      "meta": {
+        "status": "ok",
+        "source": "Sina CSI300 daily",
+        "date": "2026-12-07",
+        "close": 3994.11,
+        "ma20": 4009.5474500000005,
+        "gate_allow": false,
+        "deviation_pct": -0.385017266724208,
+        "raw_candidates": [
+          {
+            "code": "603919",
+            "name": "金徽酒",
+            "signal_close_raw": 18.92,
+            "status": "ok",
+            "gain": 0.10000000000000009,
+            "strength": 3,
+            "conditions": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "600809",
+            "name": "山西汾酒",
+            "signal_close_raw": 159.83,
+            "status": "ok",
+            "gain": 0.08535922857530909,
+            "strength": 3,
+            "conditions": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "600132",
+            "name": "重庆啤酒",
+            "signal_close_raw": 44.4,
+            "status": "ok",
+            "gain": 0.07350096711798848,
+            "strength": 3,
+            "conditions": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "002043",
+            "name": "兔 宝 宝",
+            "signal_close_raw": 13.78,
+            "status": "ok",
+            "gain": 0.06409266409266401,
+            "strength": 3,
+            "conditions": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "002946",
+            "name": "新乳业",
+            "signal_close_raw": 19.11,
+            "status": "ok",
+            "gain": 0.06284760845383786,
+            "strength": 3,
+            "conditions": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "000729",
+            "name": "燕京啤酒",
+            "signal_close_raw": 12.4,
+            "status": "ok",
+            "gain": 0.058020477815699634,
+            "strength": 3,
+            "conditions": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "600570",
+            "name": "恒生电子",
+            "signal_close_raw": 22.5,
+            "status": "ok",
+            "gain": 0.04748603351955305,
+            "strength": 3,
+            "conditions": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "600258",
+            "name": "首旅酒店",
+            "signal_close_raw": 13.99,
+            "status": "ok",
+            "gain": 0.04637247569184755,
+            "strength": 3,
+            "conditions": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "603658",
+            "name": "安图生物",
+            "signal_close_raw": 40.24,
+            "status": "ok",
+            "gain": 0.04492339652038435,
+            "strength": 3,
+            "conditions": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "603939",
+            "name": "益丰药房",
+            "signal_close_raw": 27.65,
+            "status": "ok",
+            "gain": 0.03596852753840385,
+            "strength": 3,
+            "conditions": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "000858",
+            "name": "五 粮 液",
+            "signal_close_raw": 76.84,
+            "status": "ok",
+            "gain": 0.03196347031963476,
+            "strength": 3,
+            "conditions": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "600600",
+            "name": "青岛啤酒",
+            "signal_close_raw": 58.7,
+            "status": "ok",
+            "gain": 0.029824561403508865,
+            "strength": 3,
+            "conditions": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "000536",
+            "name": "华映科技",
+            "signal_close_raw": 4.37,
+            "status": "ok",
+            "gain": 0.10075566750629728,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "002086",
+            "name": "东方海洋",
+            "signal_close_raw": 5.31,
+            "status": "ok",
+            "gain": 0.08146639511201603,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "600839",
+            "name": "四川长虹",
+            "signal_close_raw": 9.26,
+            "status": "ok",
+            "gain": 0.07674418604651168,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "002003",
+            "name": "伟星股份",
+            "signal_close_raw": 13.48,
+            "status": "ok",
+            "gain": 0.05066250974279041,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "603486",
+            "name": "科沃斯",
+            "signal_close_raw": 52.9,
+            "status": "ok",
+            "gain": 0.0506454816285995,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "603766",
+            "name": "隆鑫通用",
+            "signal_close_raw": 16.89,
+            "status": "ok",
+            "gain": 0.04841713221601518,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "600887",
+            "name": "伊利股份",
+            "signal_close_raw": 34.95,
+            "status": "ok",
+            "gain": 0.04672057502246196,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "603009",
+            "name": "北特科技",
+            "signal_close_raw": 61.5,
+            "status": "ok",
+            "gain": 0.044497282608695565,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "000596",
+            "name": "古井贡酒",
+            "signal_close_raw": 117.3,
+            "status": "ok",
+            "gain": 0.04405874499332474,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "603369",
+            "name": "今世缘",
+            "signal_close_raw": 35.91,
+            "status": "ok",
+            "gain": 0.04177545691906004,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "000568",
+            "name": "泸州老窖",
+            "signal_close_raw": 88.1,
+            "status": "ok",
+            "gain": 0.038425271098538216,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "603233",
+            "name": "大参林",
+            "signal_close_raw": 22.81,
+            "status": "ok",
+            "gain": 0.037289677125966536,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "600285",
+            "name": "羚锐制药",
+            "signal_close_raw": 25.5,
+            "status": "ok",
+            "gain": 0.03658536585365857,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "600410",
+            "name": "华胜天成",
+            "signal_close_raw": 28.49,
+            "status": "ok",
+            "gain": 0.03600000000000003,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "603288",
+            "name": "海天味业",
+            "signal_close_raw": 36.82,
+            "status": "ok",
+            "gain": 0.03310886644219968,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "600754",
+            "name": "锦江酒店",
+            "signal_close_raw": 22.31,
+            "status": "ok",
+            "gain": 0.030009233610341468,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "600398",
+            "name": "海澜之家",
+            "signal_close_raw": 6.95,
+            "status": "ok",
+            "gain": 0.029629629629629672,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "002262",
+            "name": "恩华药业",
+            "signal_close_raw": 23.12,
+            "status": "ok",
+            "gain": 0.02938557435440803,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "000538",
+            "name": "云南白药",
+            "signal_close_raw": 57.36,
+            "status": "ok",
+            "gain": 0.023554603854389677,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "600177",
+            "name": "雅戈尔",
+            "signal_close_raw": 9.53,
+            "status": "ok",
+            "gain": 0.02253218884120156,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "600535",
+            "name": "天士力",
+            "signal_close_raw": 14.7,
+            "status": "ok",
+            "gain": 0.02154273801250861,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "000034",
+            "name": "神州数码",
+            "signal_close_raw": 29.3,
+            "status": "ok",
+            "gain": 0.020550330895158453,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "002261",
+            "name": "拓维信息",
+            "signal_close_raw": 33.0,
+            "status": "ok",
+            "gain": 0.01977750309023496,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          },
+          {
+            "code": "601778",
+            "name": "晶科科技",
+            "signal_close_raw": 2.96,
+            "status": "ok",
+            "gain": 0.10037174721189568,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "code": "000786",
+            "name": "北新建材",
+            "signal_close_raw": 16.24,
+            "status": "ok",
+            "gain": 0.10027100271002731,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "code": "002173",
+            "name": "创新医疗",
+            "signal_close_raw": 17.25,
+            "status": "ok",
+            "gain": 0.10012755102040827,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "code": "603737",
+            "name": "三棵树",
+            "signal_close_raw": 23.19,
+            "status": "ok",
+            "gain": 0.10009487666034178,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "code": "002568",
+            "name": "百润股份",
+            "signal_close_raw": 18.92,
+            "status": "ok",
+            "gain": 0.10000000000000009,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "code": "002612",
+            "name": "朗姿股份",
+            "signal_close_raw": 16.63,
+            "status": "ok",
+            "gain": 0.09192383453709785,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "code": "002271",
+            "name": "东方雨虹",
+            "signal_close_raw": 9.78,
+            "status": "ok",
+            "gain": 0.06885245901639325,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "code": "605499",
+            "name": "东鹏饮料",
+            "signal_close_raw": 117.98,
+            "status": "ok",
+            "gain": 0.06307442782483319,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "code": "600583",
+            "name": "海油工程",
+            "signal_close_raw": 6.67,
+            "status": "ok",
+            "gain": 0.050393700787401574,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "code": "000888",
+            "name": "峨眉山Ａ",
+            "signal_close_raw": 10.69,
+            "status": "ok",
+            "gain": 0.05009823182711193,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "code": "002956",
+            "name": "西麦食品",
+            "signal_close_raw": 20.45,
+            "status": "ok",
+            "gain": 0.04871794871794877,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "code": "002093",
+            "name": "国脉科技",
+            "signal_close_raw": 7.8,
+            "status": "ok",
+            "gain": 0.04557640750670244,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "code": "002418",
+            "name": "康盛股份",
+            "signal_close_raw": 3.75,
+            "status": "ok",
+            "gain": 0.04456824512534818,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "code": "603027",
+            "name": "千禾味业",
+            "signal_close_raw": 6.86,
+            "status": "ok",
+            "gain": 0.04097116843702597,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "code": "002311",
+            "name": "海大集团",
+            "signal_close_raw": 51.09,
+            "status": "ok",
+            "gain": 0.03841463414634161,
+            "strength": 1,
+            "conditions": [
+              false,
+              false,
+              true
+            ]
+          },
+          {
+            "code": "600415",
+            "name": "小商品城",
+            "signal_close_raw": 12.56,
+            "status": "ok",
+            "gain": 0.031198686371100237,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "code": "600312",
+            "name": "平高电气",
+            "signal_close_raw": 23.39,
+            "status": "ok",
+            "gain": 0.02948943661971848,
+            "strength": 1,
+            "conditions": [
+              false,
+              false,
+              true
+            ]
+          },
+          {
+            "code": "000417",
+            "name": "合百集团",
+            "signal_close_raw": 6.35,
+            "status": "ok",
+            "gain": 0.027508090614886793,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "code": "000066",
+            "name": "中国长城",
+            "signal_close_raw": 14.55,
+            "status": "ok",
+            "gain": 0.02681721947777005,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "code": "601766",
+            "name": "中国中车",
+            "signal_close_raw": 6.91,
+            "status": "ok",
+            "gain": 0.023703703703703782,
+            "strength": 1,
+            "conditions": [
+              false,
+              false,
+              true
+            ]
+          },
+          {
+            "code": "002142",
+            "name": "宁波银行",
+            "signal_close_raw": 35.8,
+            "status": "ok",
+            "gain": 0.019652520649387606,
+            "strength": 1,
+            "conditions": [
+              false,
+              false,
+              true
+            ]
+          },
+          {
+            "code": "000423",
+            "name": "东阿阿胶",
+            "signal_close_raw": 53.23,
+            "status": "ok",
+            "gain": 0.018171384850803385,
+            "strength": 1,
+            "conditions": [
+              false,
+              false,
+              true
+            ]
+          },
+          {
+            "code": "603345",
+            "name": "安井食品",
+            "signal_close_raw": 94.54,
+            "status": "ok",
+            "gain": 0.017653390742734087,
+            "strength": 1,
+            "conditions": [
+              false,
+              false,
+              true
+            ]
+          },
+          {
+            "code": "600926",
+            "name": "杭州银行",
+            "signal_close_raw": 18.09,
+            "status": "ok",
+            "gain": 0.011179429849077716,
+            "strength": 1,
+            "conditions": [
+              false,
+              false,
+              true
+            ]
+          },
+          {
+            "code": "000999",
+            "name": "华润三九",
+            "signal_close_raw": 26.57,
+            "status": "ok",
+            "gain": 0.006058311245740411,
+            "strength": 1,
+            "conditions": [
+              false,
+              false,
+              true
+            ]
+          }
+        ],
+        "scan_counts": {
+          "ok": 961,
+          "missing_data": 7,
+          "excluded_ST": 1
+        }
+      },
+      "error": null,
+      "provisional": false
+    },
+    "s2": {
+      "candidates": [],
+      "meta": {
+        "market_cap_unverified": [],
+        "scan_counts": {
+          "no_trigger": 3040,
+          "excluded_st": 134,
+          "missing_data": 18
+        }
+      },
+      "error": null,
+      "provisional": false
+    },
+    "bf": {
+      "candidates": [
+        {
+          "code": "000711",
+          "name": "京蓝科技",
+          "close": 4.48,
+          "status": "raw",
+          "S": 938578162.0295,
+          "prior_limits": 1,
+          "score_bits": [
+            1,
+            1,
+            1
+          ],
+          "score": 3,
+          "category": "A",
+          "previous_broken_limit": false,
+          "bf_static_ok": true
+        }
+      ],
+      "meta": {
+        "asof": "2026-12-07",
+        "constituent_pool_size": 3050,
+        "days": 20,
+        "I": 0.9237255025964429,
+        "ma20": 0.9472956573324897,
+        "deviation_pct": -2.4881518830581872,
+        "market_gate_pass": false,
+        "valid_returns_T": 3048,
+        "constituent_count_each_day": {
+          "2026-11-10": 3050,
+          "2026-11-11": 3050,
+          "2026-11-12": 3049,
+          "2026-11-13": 3047,
+          "2026-11-16": 3046,
+          "2026-11-17": 3046,
+          "2026-11-18": 3046,
+          "2026-11-19": 3045,
+          "2026-11-20": 3046,
+          "2026-11-23": 3044,
+          "2026-11-24": 3044,
+          "2026-11-25": 3046,
+          "2026-11-26": 3046,
+          "2026-11-27": 3049,
+          "2026-11-30": 3049,
+          "2026-12-01": 3048,
+          "2026-12-02": 3048,
+          "2026-12-03": 3047,
+          "2026-12-04": 3046,
+          "2026-12-07": 3048
+        },
+        "daily_market_returns": {
+          "2026-11-10": 0.013206450973033489,
+          "2026-11-11": 0.008763165720683018,
+          "2026-11-12": -0.01264421286178335,
+          "2026-11-13": -0.01728943739192702,
+          "2026-11-16": -0.01521690116585037,
+          "2026-11-17": -0.013038837386994042,
+          "2026-11-18": -0.009639263051631947,
+          "2026-11-19": -0.022336809325340573,
+          "2026-11-20": -0.041080902403208615,
+          "2026-11-23": 0.02011803146645192,
+          "2026-11-24": -0.004174412683900923,
+          "2026-11-25": -0.028420342617431586,
+          "2026-11-26": -0.0012217772156058035,
+          "2026-11-27": 0.05166844459591143,
+          "2026-11-30": 0.027382618681965953,
+          "2026-12-01": -0.006242518461243044,
+          "2026-12-02": 0.008704391920133366,
+          "2026-12-03": 0.007135525597957506,
+          "2026-12-04": -0.03453921272289019,
+          "2026-12-07": -0.005758108993851444
+        },
+        "index_basis": "fixed 2026-11-03 non-ST 3050; historical ST may be included; active and valid prior-market-day return required",
+        "source": "TDX raw daily packages; no fill for suspensions",
+        "warning": "user-modified research strategy; not the original 3297 frozen universe; no historical backtest validation",
+        "raw_candidates": [
+          {
+            "code": "000711",
+            "name": "京蓝科技",
+            "close": 4.48,
+            "status": "raw",
+            "S": 938578162.0295,
+            "prior_limits": 1,
+            "score_bits": [
+              1,
+              1,
+              1
+            ],
+            "score": 3,
+            "category": "A",
+            "previous_broken_limit": false,
+            "bf_static_ok": true
+          },
+          {
+            "code": "000721",
+            "name": "西安饮食",
+            "close": 6.24,
+            "status": "raw",
+            "S": 74318670.032,
+            "prior_limits": 1,
+            "score_bits": [
+              1,
+              0,
+              0
+            ],
+            "score": 1,
+            "category": "discard",
+            "previous_broken_limit": false,
+            "bf_static_ok": false
+          },
+          {
+            "code": "001306",
+            "name": "夏厦精密",
+            "close": 57.34,
+            "status": "raw",
+            "S": 67553974.758,
+            "prior_limits": 2,
+            "score_bits": [
+              0,
+              0,
+              0
+            ],
+            "score": 0,
+            "category": "discard",
+            "previous_broken_limit": false,
+            "bf_static_ok": false
+          },
+          {
+            "code": "002713",
+            "name": "东易日盛",
+            "close": 7.99,
+            "status": "raw",
+            "S": 185063368.232,
+            "prior_limits": 1,
+            "score_bits": [
+              1,
+              0,
+              1
+            ],
+            "score": 2,
+            "category": "B",
+            "previous_broken_limit": false,
+            "bf_static_ok": false
+          },
+          {
+            "code": "002868",
+            "name": "绿康生化",
+            "close": 18.14,
+            "status": "raw",
+            "S": 33541693.140499998,
+            "prior_limits": 1,
+            "score_bits": [
+              1,
+              0,
+              1
+            ],
+            "score": 2,
+            "category": "B",
+            "previous_broken_limit": false,
+            "bf_static_ok": false
+          },
+          {
+            "code": "002990",
+            "name": "盛视科技",
+            "close": 36.66,
+            "status": "raw",
+            "S": 335987296.52750003,
+            "prior_limits": 2,
+            "score_bits": [
+              0,
+              1,
+              0
+            ],
+            "score": 1,
+            "category": "discard",
+            "previous_broken_limit": false,
+            "bf_static_ok": true
+          },
+          {
+            "code": "003005",
+            "name": "竞业达",
+            "close": 13.2,
+            "status": "raw",
+            "S": 89293775.9385,
+            "prior_limits": 1,
+            "score_bits": [
+              1,
+              0,
+              0
+            ],
+            "score": 1,
+            "category": "discard",
+            "previous_broken_limit": false,
+            "bf_static_ok": false
+          },
+          {
+            "code": "600280",
+            "name": "中央商场",
+            "close": 3.18,
+            "status": "raw",
+            "S": 350167310.15,
+            "prior_limits": 1,
+            "score_bits": [
+              1,
+              1,
+              0
+            ],
+            "score": 2,
+            "category": "B",
+            "previous_broken_limit": false,
+            "bf_static_ok": true
+          },
+          {
+            "code": "603040",
+            "name": "新坐标",
+            "close": 39.82,
+            "status": "raw",
+            "S": 225621547.95,
+            "prior_limits": 2,
+            "score_bits": [
+              0,
+              0,
+              0
+            ],
+            "score": 0,
+            "category": "discard",
+            "previous_broken_limit": false,
+            "bf_static_ok": true
+          },
+          {
+            "code": "603080",
+            "name": "新疆火炬",
+            "close": 21.71,
+            "status": "raw",
+            "S": 112333206.5,
+            "prior_limits": 3,
+            "score_bits": [
+              0,
+              0,
+              0
+            ],
+            "score": 0,
+            "category": "discard",
+            "previous_broken_limit": false,
+            "bf_static_ok": false
+          },
+          {
+            "code": "603708",
+            "name": "家家悦",
+            "close": 11.06,
+            "status": "raw",
+            "S": 208570058.85,
+            "prior_limits": 1,
+            "score_bits": [
+              1,
+              0,
+              0
+            ],
+            "score": 1,
+            "category": "discard",
+            "previous_broken_limit": false,
+            "bf_static_ok": true
+          }
+        ],
+        "selected_pool": [
+          {
+            "code": "000711",
+            "name": "京蓝科技",
+            "close": 4.48,
+            "status": "raw",
+            "S": 938578162.0295,
+            "prior_limits": 1,
+            "score_bits": [
+              1,
+              1,
+              1
+            ],
+            "score": 3,
+            "category": "A",
+            "previous_broken_limit": false,
+            "bf_static_ok": true
+          }
+        ],
+        "scan_counts": {
+          "no_raw_signal": 2564,
+          "excluded_basic": 237,
+          "limit_rule_or_ST_unverified": 142,
+          "excluded_liquidity": 224,
+          "missing_data": 14,
+          "raw": 11
+        }
+      },
+      "error": null,
+      "provisional": false
+    },
+    "fb": {
+      "candidates": [
+        {
+          "code": "600059",
+          "name": "古越龙山",
+          "close": 8.64,
+          "pos60_med": 0.9373134328358209,
+          "money_t": 685099660.0,
+          "B_MA20": -0.01816048457336228
+        },
+        {
+          "code": "600235",
+          "name": "民丰特纸",
+          "close": 5.67,
+          "pos60_med": 0.9139307897071876,
+          "money_t": 190536575.0,
+          "B_MA20": -0.01816048457336228
+        },
+        {
+          "code": "600280",
+          "name": "中央商场",
+          "close": 3.18,
+          "pos60_med": 0.9714285714285716,
+          "money_t": 439836214.0,
+          "B_MA20": -0.01816048457336228
+        },
+        {
+          "code": "601579",
+          "name": "会稽山",
+          "close": 22.02,
+          "pos60_med": 0.8559213339033773,
+          "money_t": 403696120.0,
+          "B_MA20": -0.01816048457336228
+        },
+        {
+          "code": "601778",
+          "name": "晶科科技",
+          "close": 2.96,
+          "pos60_med": 0.8065967016491754,
+          "money_t": 565439703.0,
+          "B_MA20": -0.01816048457336228
+        },
+        {
+          "code": "603040",
+          "name": "新坐标",
+          "close": 39.82,
+          "pos60_med": 0.9101713010035021,
+          "money_t": 204331256.0,
+          "B_MA20": -0.01816048457336228
+        },
+        {
+          "code": "603118",
+          "name": "共进股份",
+          "close": 15.53,
+          "pos60_med": 0.9982325910215624,
+          "money_t": 639594736.0,
+          "B_MA20": -0.01816048457336228
+        },
+        {
+          "code": "603737",
+          "name": "三棵树",
+          "close": 23.19,
+          "pos60_med": 0.9719550058533105,
+          "money_t": 253230973.0,
+          "B_MA20": -0.01816048457336228
+        },
+        {
+          "code": "603983",
+          "name": "丸美生物",
+          "close": 30.72,
+          "pos60_med": 0.9958994473168122,
+          "money_t": 117913463.0,
+          "B_MA20": -0.01816048457336228
+        },
+        {
+          "code": "000711",
+          "name": "京蓝科技",
+          "close": 4.48,
+          "pos60_med": 0.9633136094674563,
+          "money_t": 317339870.0,
+          "B_MA20": -0.01816048457336228
+        },
+        {
+          "code": "000721",
+          "name": "西安饮食",
+          "close": 6.24,
+          "pos60_med": 0.937190082644628,
+          "money_t": 195869239.44,
+          "B_MA20": -0.01816048457336228
+        },
+        {
+          "code": "000786",
+          "name": "北新建材",
+          "close": 16.24,
+          "pos60_med": 0.9044117647058826,
+          "money_t": 863875186.29,
+          "B_MA20": -0.01816048457336228
+        },
+        {
+          "code": "002161",
+          "name": "远 望 谷",
+          "close": 5.06,
+          "pos60_med": 0.8479262672811058,
+          "money_t": 100246959.06,
+          "B_MA20": -0.01816048457336228
+        },
+        {
+          "code": "002172",
+          "name": "澳洋健康",
+          "close": 4.81,
+          "pos60_med": 0.8245283018867925,
+          "money_t": 472196090.61,
+          "B_MA20": -0.01816048457336228
+        },
+        {
+          "code": "002173",
+          "name": "创新医疗",
+          "close": 17.25,
+          "pos60_med": 0.9403298350824589,
+          "money_t": 1489664369.45,
+          "B_MA20": -0.01816048457336228
+        },
+        {
+          "code": "002195",
+          "name": "岩山科技",
+          "close": 5.7,
+          "pos60_med": 0.8907996560619089,
+          "money_t": 648232189.22,
+          "B_MA20": -0.01816048457336228
+        },
+        {
+          "code": "002372",
+          "name": "伟星新材",
+          "close": 8.65,
+          "pos60_med": 0.9346016646848984,
+          "money_t": 271661374.12,
+          "B_MA20": -0.01816048457336228
+        },
+        {
+          "code": "002568",
+          "name": "百润股份",
+          "close": 18.92,
+          "pos60_med": 0.9775504404660417,
+          "money_t": 534466034.19,
+          "B_MA20": -0.01816048457336228
+        },
+        {
+          "code": "002990",
+          "name": "盛视科技",
+          "close": 36.66,
+          "pos60_med": 0.7847892630091827,
+          "money_t": 496119952.82,
+          "B_MA20": -0.01816048457336228
+        },
+        {
+          "code": "003010",
+          "name": "若羽臣",
+          "close": 29.32,
+          "pos60_med": 0.9705025491624184,
+          "money_t": 286806804.78,
+          "B_MA20": -0.01816048457336228
+        }
+      ],
+      "meta": {
+        "B_MA20": -0.01816048457336228
+      },
+      "error": null,
+      "provisional": false
+    }
+  },
+  "updated_at": "2026-12-07T22:04:57.557891+08:00",
+  "data_gaps": []
+}
