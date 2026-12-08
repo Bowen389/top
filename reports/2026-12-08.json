@@ -411,8 +411,8 @@
             "name": "中央商场",
             "close": 3.5,
             "gain_pct": 10.0629,
-            "trade_id": "100460856",
-            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
+            "trade_id": "100460860",
+            "disclosure_reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
             "qualifying_amount_yuan": null,
             "reason": "no_qualifying_institution_buy"
           },
@@ -422,8 +422,8 @@
             "name": "中央商场",
             "close": 3.5,
             "gain_pct": 10.0629,
-            "trade_id": "100460860",
-            "disclosure_reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
+            "trade_id": "100460856",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
             "qualifying_amount_yuan": null,
             "reason": "no_qualifying_institution_buy"
           },
@@ -499,8 +499,8 @@
             "name": "全筑股份",
             "close": 2.57,
             "gain_pct": -9.1873,
-            "trade_id": "100460848",
-            "disclosure_reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券",
+            "trade_id": "100460854",
+            "disclosure_reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券",
             "qualifying_amount_yuan": null,
             "reason": "gain_below_5pct"
           },
@@ -510,8 +510,8 @@
             "name": "全筑股份",
             "close": 2.57,
             "gain_pct": -9.1873,
-            "trade_id": "100460854",
-            "disclosure_reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券",
+            "trade_id": "100460848",
+            "disclosure_reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券",
             "qualifying_amount_yuan": null,
             "reason": "gain_below_5pct"
           },
@@ -532,8 +532,8 @@
             "name": "新疆火炬",
             "close": 23.88,
             "gain_pct": 9.9954,
-            "trade_id": "100460852",
-            "disclosure_reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
+            "trade_id": "100460859",
+            "disclosure_reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
             "qualifying_amount_yuan": null,
             "reason": "no_qualifying_institution_buy"
           },
@@ -543,8 +543,8 @@
             "name": "新疆火炬",
             "close": 23.88,
             "gain_pct": 9.9954,
-            "trade_id": "100460859",
-            "disclosure_reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
+            "trade_id": "100460852",
+            "disclosure_reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
             "qualifying_amount_yuan": null,
             "reason": "no_qualifying_institution_buy"
           },
@@ -2536,6 +2536,6 @@
       "provisional": false
     }
   },
-  "updated_at": "2026-12-09T05:18:41.842193+08:00",
+  "updated_at": "2026-12-09T05:30:24.758571+08:00",
   "data_gaps": []
 }
