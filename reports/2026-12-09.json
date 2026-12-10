@@ -164,8 +164,8 @@
             "name": "神州信息",
             "close": 14.76,
             "gain_pct": 9.9851,
-            "trade_id": "100461146",
-            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
+            "trade_id": "100461152",
+            "disclosure_reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -175,8 +175,8 @@
             "name": "神州信息",
             "close": 14.76,
             "gain_pct": 9.9851,
-            "trade_id": "100461152",
-            "disclosure_reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+            "trade_id": "100461146",
+            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -351,8 +351,8 @@
             "name": "欧菲光",
             "close": 6.36,
             "gain_pct": 10.0346,
-            "trade_id": "100461143",
-            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
+            "trade_id": "100461167",
+            "disclosure_reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -362,8 +362,8 @@
             "name": "欧菲光",
             "close": 6.36,
             "gain_pct": 10.0346,
-            "trade_id": "100461167",
-            "disclosure_reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+            "trade_id": "100461143",
+            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -664,9 +664,9 @@
         ],
         "data_gaps": [],
         "source_counts": {
-          "overview": 66,
-          "buy": 340,
-          "sell": 340
+          "overview": 67,
+          "buy": 345,
+          "sell": 345
         },
         "disclosure_note": "两次快照一致不代表交易所当天全部披露已完成",
         "n3_error": null
@@ -1354,6 +1354,6 @@
       "provisional": false
     }
   },
-  "updated_at": "2026-12-10T08:00:35.535796+08:00",
+  "updated_at": "2026-12-10T08:17:13.674488+08:00",
   "data_gaps": []
 }
