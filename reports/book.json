@@ -13,75 +13,15 @@
       "peak": 202311.07
     },
     "bf": {
-      "cash": 96752.12,
-      "positions": {
-        "603203": {
-          "signal": {
-            "code": "603203",
-            "name": "快克智能",
-            "close": 41.42,
-            "S": 410013642.0,
-            "prior_limits": 2,
-            "score_bits": [
-              0,
-              1,
-              1
-            ],
-            "score": 2,
-            "category": "B",
-            "previous_broken_limit": false,
-            "bf_static_ok": true,
-            "signal_date": "2026-12-15",
-            "gap": -0.03380009657170446,
-            "trade_class": null
-          },
-          "route": "bf",
-          "buy_date": "2026-12-16",
-          "due": "2026-12-17",
-          "shares": 1800,
-          "cost": 72079.21,
-          "mark": 73926.92653673163,
-          "last_close": 41.05,
-          "deferred": 0,
-          "extensions": 0
-        }
-      },
-      "equity": 170679.05,
+      "cash": 167503.58,
+      "positions": {},
+      "equity": 167503.58,
       "peak": 205417.39
     },
     "lh": {
-      "cash": 119650.37,
-      "positions": {
-        "603809": {
-          "signal": {
-            "code": "603809",
-            "name": "豪能股份",
-            "close": 9.67,
-            "gain_pct": 6.3806,
-            "trade_id": "100465045",
-            "disclosure_reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
-            "qualifying_amount_yuan": 69082346.16,
-            "reason": "institution_buy_sum_gt20m",
-            "n3_tag": "N3",
-            "volume_tag": "未通过：量比≥3",
-            "volume_ratio_20": 4.182075948429834,
-            "low_multiple_120": 1.3192360163710775,
-            "signal_date": "2026-12-15",
-            "gap": -0.0010341261633919352,
-            "trade_class": null
-          },
-          "route": "lh",
-          "buy_date": "2026-12-16",
-          "due": "2026-12-17",
-          "shares": 6000,
-          "cost": 58024.0,
-          "mark": 56456.63354037267,
-          "last_close": 9.4,
-          "deferred": 0,
-          "extensions": 0
-        }
-      },
-      "equity": 176107.0,
+      "cash": 175389.0,
+      "positions": {},
+      "equity": 175389.0,
       "peak": 224975.36
     },
     "n3": {
@@ -21661,7 +21601,95 @@
       "strategy": "lh",
       "date": "2026-12-16",
       "status": "SELL"
+    },
+    {
+      "code": "603098",
+      "name": "森特股份",
+      "close": 11.95,
+      "S": 62265478.25,
+      "prior_limits": 1,
+      "score_bits": [
+        1,
+        0,
+        1
+      ],
+      "score": 2,
+      "category": "B",
+      "previous_broken_limit": false,
+      "bf_static_ok": false,
+      "signal_date": "2026-12-16",
+      "gap": 0.04435146443514659,
+      "trade_class": null,
+      "reason": "预算不足一手",
+      "signal_id": "bf:2026-12-16:603098",
+      "strategy": "bf",
+      "date": "2026-12-17",
+      "status": "SKIP"
+    },
+    {
+      "code": "603203",
+      "name": "快克智能",
+      "close": 41.42,
+      "S": 410013642.0,
+      "prior_limits": 2,
+      "score_bits": [
+        0,
+        1,
+        1
+      ],
+      "score": 2,
+      "category": "B",
+      "previous_broken_limit": false,
+      "bf_static_ok": true,
+      "signal_date": "2026-12-15",
+      "gap": -0.03380009657170446,
+      "trade_class": null,
+      "side": "SELL",
+      "price": 39.3103,
+      "shares": 1800,
+      "fee": 7.08,
+      "gross": 70758.54,
+      "net_profit": -1327.75,
+      "cash_after": 167503.58,
+      "deferred_days": 0,
+      "reason": "到期",
+      "source": "TDX日线模拟",
+      "signal_id": "bf:2026-12-15:603203",
+      "strategy": "bf",
+      "date": "2026-12-17",
+      "status": "SELL"
+    },
+    {
+      "code": "603809",
+      "name": "豪能股份",
+      "close": 9.67,
+      "gain_pct": 6.3806,
+      "trade_id": "100465045",
+      "disclosure_reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
+      "qualifying_amount_yuan": 69082346.16,
+      "reason": "到期",
+      "n3_tag": "N3",
+      "volume_tag": "未通过：量比≥3",
+      "volume_ratio_20": 4.182075948429834,
+      "low_multiple_120": 1.3192360163710775,
+      "signal_date": "2026-12-15",
+      "gap": -0.0010341261633919352,
+      "trade_class": null,
+      "side": "SELL",
+      "price": 9.2907,
+      "shares": 6000,
+      "fee": 5.57,
+      "gross": 55744.2,
+      "net_profit": -2285.37,
+      "cash_after": 175389.0,
+      "deferred_days": 0,
+      "source": "TDX日线模拟",
+      "signal_reason": "institution_buy_sum_gt20m",
+      "signal_id": "lh:2026-12-15:603809",
+      "strategy": "lh",
+      "date": "2026-12-17",
+      "status": "SELL"
     }
   ],
-  "last_session": "2026-12-16"
+  "last_session": "2026-12-17"
 }
