@@ -13,9 +13,40 @@
       "peak": 202311.07
     },
     "bf": {
-      "cash": 167503.58,
-      "positions": {},
-      "equity": 167503.58,
+      "cash": 67591.35,
+      "positions": {
+        "603169": {
+          "signal": {
+            "code": "603169",
+            "name": "兰石重装",
+            "close": 6.14,
+            "S": 305812717.55,
+            "prior_limits": 1,
+            "score_bits": [
+              1,
+              1,
+              0
+            ],
+            "score": 2,
+            "category": "B",
+            "previous_broken_limit": false,
+            "bf_static_ok": true,
+            "signal_date": "2026-12-17",
+            "gap": 0.03583061889250816,
+            "trade_class": null
+          },
+          "route": "bf",
+          "buy_date": "2026-12-18",
+          "due": "2026-12-21",
+          "shares": 15700,
+          "cost": 99912.23,
+          "mark": 103200.89886792452,
+          "last_close": 6.57,
+          "deferred": 0,
+          "extensions": 0
+        }
+      },
+      "equity": 170792.25,
       "peak": 205417.39
     },
     "lh": {
@@ -21689,7 +21720,39 @@
       "strategy": "lh",
       "date": "2026-12-17",
       "status": "SELL"
+    },
+    {
+      "code": "603169",
+      "name": "兰石重装",
+      "close": 6.14,
+      "S": 305812717.55,
+      "prior_limits": 1,
+      "score_bits": [
+        1,
+        1,
+        0
+      ],
+      "score": 2,
+      "category": "B",
+      "previous_broken_limit": false,
+      "bf_static_ok": true,
+      "signal_date": "2026-12-17",
+      "gap": 0.03583061889250816,
+      "trade_class": null,
+      "side": "BUY",
+      "price": 6.3632,
+      "shares": 15700,
+      "gross": 99902.24,
+      "fee": 9.99,
+      "cash_after": 67591.35,
+      "due": "2026-12-21",
+      "route": "bf",
+      "source": "TDX日线模拟",
+      "signal_id": "bf:2026-12-17:603169",
+      "strategy": "bf",
+      "date": "2026-12-18",
+      "status": "BUY"
     }
   ],
-  "last_session": "2026-12-17"
+  "last_session": "2026-12-18"
 }
