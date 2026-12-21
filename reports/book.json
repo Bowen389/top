@@ -13,40 +13,70 @@
       "peak": 202311.07
     },
     "bf": {
-      "cash": 67591.35,
+      "cash": 102964.75,
       "positions": {
-        "603169": {
+        "002031": {
           "signal": {
-            "code": "603169",
-            "name": "兰石重装",
-            "close": 6.14,
-            "S": 305812717.55,
+            "code": "002031",
+            "name": "巨轮智能",
+            "close": 5.57,
+            "S": 494177618.083,
             "prior_limits": 1,
             "score_bits": [
               1,
               1,
-              0
+              1
             ],
-            "score": 2,
-            "category": "B",
+            "score": 3,
+            "category": "A",
             "previous_broken_limit": false,
             "bf_static_ok": true,
-            "signal_date": "2026-12-17",
-            "gap": 0.03583061889250816,
+            "signal_date": "2026-12-18",
+            "gap": -0.04308797127468589,
             "trade_class": null
           },
           "route": "bf",
-          "buy_date": "2026-12-18",
-          "due": "2026-12-21",
-          "shares": 15700,
-          "cost": 99912.23,
-          "mark": 103200.89886792452,
-          "last_close": 6.57,
+          "buy_date": "2026-12-21",
+          "due": "2026-12-22",
+          "shares": 12200,
+          "cost": 65065.45,
+          "mark": 68720.7940337711,
+          "last_close": 5.63,
+          "deferred": 0,
+          "extensions": 0
+        },
+        "603360": {
+          "signal": {
+            "code": "603360",
+            "name": "百傲化学",
+            "close": 11.94,
+            "S": 473657070.3,
+            "prior_limits": 1,
+            "score_bits": [
+              1,
+              1,
+              1
+            ],
+            "score": 3,
+            "category": "A",
+            "previous_broken_limit": false,
+            "bf_static_ok": true,
+            "signal_date": "2026-12-18",
+            "gap": 0.035175879396984966,
+            "trade_class": null
+          },
+          "route": "bf",
+          "buy_date": "2026-12-21",
+          "due": "2026-12-22",
+          "shares": 100,
+          "cost": 1236.74,
+          "mark": 1313.658624595469,
+          "last_close": 13.13,
           "deferred": 0,
           "extensions": 0
         }
       },
-      "equity": 170792.25,
+      "equity": 172999.2,
       "peak": 205417.39
     },
     "lh": {
@@ -21752,7 +21782,104 @@
       "strategy": "bf",
       "date": "2026-12-18",
       "status": "BUY"
+    },
+    {
+      "code": "002031",
+      "name": "巨轮智能",
+      "close": 5.57,
+      "S": 494177618.083,
+      "prior_limits": 1,
+      "score_bits": [
+        1,
+        1,
+        1
+      ],
+      "score": 3,
+      "category": "A",
+      "previous_broken_limit": false,
+      "bf_static_ok": true,
+      "signal_date": "2026-12-18",
+      "gap": -0.04308797127468589,
+      "trade_class": null,
+      "side": "BUY",
+      "price": 5.3327,
+      "shares": 12200,
+      "gross": 65058.94,
+      "fee": 6.51,
+      "cash_after": 2525.9,
+      "due": "2026-12-22",
+      "route": "bf",
+      "source": "TDX日线模拟",
+      "signal_id": "bf:2026-12-18:002031",
+      "strategy": "bf",
+      "date": "2026-12-21",
+      "status": "BUY"
+    },
+    {
+      "code": "603360",
+      "name": "百傲化学",
+      "close": 11.94,
+      "S": 473657070.3,
+      "prior_limits": 1,
+      "score_bits": [
+        1,
+        1,
+        1
+      ],
+      "score": 3,
+      "category": "A",
+      "previous_broken_limit": false,
+      "bf_static_ok": true,
+      "signal_date": "2026-12-18",
+      "gap": 0.035175879396984966,
+      "trade_class": null,
+      "side": "BUY",
+      "price": 12.3662,
+      "shares": 100,
+      "gross": 1236.62,
+      "fee": 0.12,
+      "cash_after": 1289.16,
+      "due": "2026-12-22",
+      "route": "bf",
+      "source": "TDX日线模拟",
+      "signal_id": "bf:2026-12-18:603360",
+      "strategy": "bf",
+      "date": "2026-12-21",
+      "status": "BUY"
+    },
+    {
+      "code": "603169",
+      "name": "兰石重装",
+      "close": 6.14,
+      "S": 305812717.55,
+      "prior_limits": 1,
+      "score_bits": [
+        1,
+        1,
+        0
+      ],
+      "score": 2,
+      "category": "B",
+      "previous_broken_limit": false,
+      "bf_static_ok": true,
+      "signal_date": "2026-12-17",
+      "gap": 0.03583061889250816,
+      "trade_class": null,
+      "side": "SELL",
+      "price": 6.4768,
+      "shares": 15700,
+      "fee": 10.17,
+      "gross": 101685.76,
+      "net_profit": 1763.36,
+      "cash_after": 102964.75,
+      "deferred_days": 0,
+      "reason": "到期",
+      "source": "TDX日线模拟",
+      "signal_id": "bf:2026-12-17:603169",
+      "strategy": "bf",
+      "date": "2026-12-21",
+      "status": "SELL"
     }
   ],
-  "last_session": "2026-12-18"
+  "last_session": "2026-12-21"
 }
