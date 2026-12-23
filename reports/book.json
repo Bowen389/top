@@ -13,7 +13,7 @@
       "peak": 202311.07
     },
     "bf": {
-      "cash": 65597.54,
+      "cash": 160702.43,
       "positions": {
         "603360": {
           "signal": {
@@ -40,73 +40,13 @@
           "due": "2026-12-22",
           "shares": 100,
           "cost": 1236.74,
-          "mark": 1313.658624595469,
-          "last_close": 13.13,
-          "deferred": 1,
-          "extensions": 0
-        },
-        "002212": {
-          "signal": {
-            "code": "002212",
-            "name": "天融信",
-            "close": 7.55,
-            "S": 773820409.7875,
-            "prior_limits": 1,
-            "score_bits": [
-              1,
-              1,
-              1
-            ],
-            "score": 3,
-            "category": "A",
-            "previous_broken_limit": false,
-            "bf_static_ok": true,
-            "signal_date": "2026-12-21",
-            "gap": 0.003973509933774766,
-            "trade_class": null
-          },
-          "route": "bf",
-          "buy_date": "2026-12-22",
-          "due": "2026-12-23",
-          "shares": 13100,
-          "cost": 99357.71,
-          "mark": 91614.90530343009,
-          "last_close": 6.99,
-          "deferred": 0,
-          "extensions": 0
-        },
-        "600571": {
-          "signal": {
-            "code": "600571",
-            "name": "信雅达",
-            "close": 11.14,
-            "S": 367810353.9,
-            "prior_limits": 1,
-            "score_bits": [
-              1,
-              1,
-              1
-            ],
-            "score": 3,
-            "category": "A",
-            "previous_broken_limit": false,
-            "bf_static_ok": true,
-            "signal_date": "2026-12-21",
-            "gap": 0.0053859964093356805,
-            "trade_class": null
-          },
-          "route": "bf",
-          "buy_date": "2026-12-22",
-          "due": "2026-12-23",
-          "shares": 300,
-          "cost": 3362.02,
-          "mark": 3388.6935000000003,
-          "last_close": 11.29,
-          "deferred": 0,
+          "mark": 1182.592912621359,
+          "last_close": 11.82,
+          "deferred": 2,
           "extensions": 0
         }
       },
-      "equity": 161914.8,
+      "equity": 161885.02,
       "peak": 205417.39
     },
     "lh": {
@@ -22030,7 +21970,97 @@
       "strategy": "bf",
       "date": "2026-12-22",
       "status": "DEFER"
+    },
+    {
+      "code": "603360",
+      "name": "百傲化学",
+      "close": 11.94,
+      "S": 473657070.3,
+      "prior_limits": 1,
+      "score_bits": [
+        1,
+        1,
+        1
+      ],
+      "score": 3,
+      "category": "A",
+      "previous_broken_limit": false,
+      "bf_static_ok": true,
+      "signal_date": "2026-12-18",
+      "gap": 0.035175879396984966,
+      "trade_class": null,
+      "reason": "停牌、缺数据或跌停",
+      "signal_id": "bf:2026-12-18:603360",
+      "strategy": "bf",
+      "date": "2026-12-23",
+      "status": "DEFER"
+    },
+    {
+      "code": "002212",
+      "name": "天融信",
+      "close": 7.55,
+      "S": 773820409.7875,
+      "prior_limits": 1,
+      "score_bits": [
+        1,
+        1,
+        1
+      ],
+      "score": 3,
+      "category": "A",
+      "previous_broken_limit": false,
+      "bf_static_ok": true,
+      "signal_date": "2026-12-21",
+      "gap": 0.003973509933774766,
+      "trade_class": null,
+      "side": "SELL",
+      "price": 6.9965,
+      "shares": 13100,
+      "fee": 9.17,
+      "gross": 91654.15,
+      "net_profit": -7712.73,
+      "cash_after": 157242.52,
+      "deferred_days": 0,
+      "reason": "到期",
+      "source": "TDX日线模拟",
+      "signal_id": "bf:2026-12-21:002212",
+      "strategy": "bf",
+      "date": "2026-12-23",
+      "status": "SELL"
+    },
+    {
+      "code": "600571",
+      "name": "信雅达",
+      "close": 11.14,
+      "S": 367810353.9,
+      "prior_limits": 1,
+      "score_bits": [
+        1,
+        1,
+        1
+      ],
+      "score": 3,
+      "category": "A",
+      "previous_broken_limit": false,
+      "bf_static_ok": true,
+      "signal_date": "2026-12-21",
+      "gap": 0.0053859964093356805,
+      "trade_class": null,
+      "side": "SELL",
+      "price": 11.5342,
+      "shares": 300,
+      "fee": 0.35,
+      "gross": 3460.26,
+      "net_profit": 97.89,
+      "cash_after": 160702.43,
+      "deferred_days": 0,
+      "reason": "到期",
+      "source": "TDX日线模拟",
+      "signal_id": "bf:2026-12-21:600571",
+      "strategy": "bf",
+      "date": "2026-12-23",
+      "status": "SELL"
     }
   ],
-  "last_session": "2026-12-22"
+  "last_session": "2026-12-23"
 }
