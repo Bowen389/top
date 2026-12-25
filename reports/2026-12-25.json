@@ -22,11 +22,6 @@
             "reason": "ST excluded"
           },
           {
-            "code": "002439",
-            "name": "启明星辰",
-            "reason": "incomplete seat rows: buy"
-          },
-          {
             "code": "002514",
             "name": "*ST宝馨",
             "reason": "ST excluded"
@@ -289,6 +284,17 @@
           },
           {
             "date": "2026-12-25",
+            "code": "002439",
+            "name": "启明星辰",
+            "close": 17.41,
+            "gain_pct": 9.981,
+            "trade_id": "100471363",
+            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-25",
             "code": "002467",
             "name": "二六三",
             "close": 6.88,
@@ -370,8 +376,8 @@
             "name": "东方嘉盛",
             "close": 18.33,
             "gain_pct": 10.024,
-            "trade_id": "100471341",
-            "disclosure_reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+            "trade_id": "100471345",
+            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -381,8 +387,8 @@
             "name": "东方嘉盛",
             "close": 18.33,
             "gain_pct": 10.024,
-            "trade_id": "100471345",
-            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
+            "trade_id": "100471341",
+            "disclosure_reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -447,8 +453,8 @@
             "name": "山鹰国际",
             "close": 0.52,
             "gain_pct": -10.3448,
-            "trade_id": "100471879",
-            "disclosure_reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券",
+            "trade_id": "100471885",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
             "qualifying_amount_yuan": null,
             "reason": "gain_below_5pct"
           },
@@ -458,8 +464,8 @@
             "name": "山鹰国际",
             "close": 0.52,
             "gain_pct": -10.3448,
-            "trade_id": "100471885",
-            "disclosure_reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
+            "trade_id": "100471879",
+            "disclosure_reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券",
             "qualifying_amount_yuan": null,
             "reason": "gain_below_5pct"
           },
@@ -707,11 +713,6 @@
           }
         ],
         "data_gaps": [
-          {
-            "code": "002439",
-            "name": "启明星辰",
-            "reason": "incomplete seat rows: buy"
-          },
           {
             "code": "601500",
             "name": "通用股份",
@@ -1177,10 +1178,9 @@
       "provisional": false
     }
   },
-  "updated_at": "2026-12-25T18:01:03.016398+08:00",
+  "updated_at": "2026-12-26T00:29:23.906958+08:00",
   "data_gaps": [
     "龙虎榜机构席位：部分数据待核验，候选暂定",
-    "龙虎榜 002439 启明星辰：incomplete seat rows: buy",
     "龙虎榜 601500 通用股份：missing or unexpected disclosure groups: sell"
   ]
 }
