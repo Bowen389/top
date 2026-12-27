@@ -1182,5 +1182,280 @@
   "data_gaps": [
     "龙虎榜机构席位：部分数据待核验，候选暂定",
     "龙虎榜 601500 通用股份：missing or unexpected disclosure groups: sell"
+  ],
+  "institution_v2": {
+    "date": "2026-12-25",
+    "candidates": [],
+    "issues": [],
+    "rejected": [
+      {
+        "code": "000158",
+        "name": "常山北明",
+        "period": 1,
+        "net": 91558980.87,
+        "why": "收盘跌停"
+      },
+      {
+        "code": "000980",
+        "name": "众泰汽车",
+        "period": 1,
+        "net": 25360353.52,
+        "why": "未过原买榜金额或零卖门槛"
+      },
+      {
+        "code": "002439",
+        "name": "启明星辰",
+        "period": 1,
+        "net": 72660923.36,
+        "why": "首板"
+      },
+      {
+        "code": "002645",
+        "name": "华宏科技",
+        "period": 1,
+        "net": 32688676.33,
+        "why": "首板"
+      },
+      {
+        "code": "003029",
+        "name": "吉大正元",
+        "period": 1,
+        "net": 22489026.12,
+        "why": "卖榜有机构"
+      }
+    ],
+    "tracker": {
+      "date": "2026-12-25",
+      "sample": [
+        [
+          "2026-07-27",
+          -0.047289132066478
+        ],
+        [
+          "2026-07-29",
+          -0.036324248406715
+        ],
+        [
+          "2026-09-02",
+          0.066410438053933
+        ],
+        [
+          "2026-09-03",
+          -0.018759044766625
+        ],
+        [
+          "2026-09-07",
+          0.08541998830639
+        ],
+        [
+          "2026-10-20",
+          0.108557634746809
+        ],
+        [
+          "2026-10-28",
+          0.106642732240663
+        ],
+        [
+          "2026-11-02",
+          -0.008401257018064
+        ],
+        [
+          "2026-12-04",
+          0.075325923340811
+        ],
+        [
+          "2026-12-21",
+          0.122375350661652
+        ]
+      ],
+      "accounts": {
+        "guard": {
+          "positions": {},
+          "cash": 200000.0
+        },
+        "n5": {
+          "positions": {},
+          "cash": 200000.0
+        },
+        "strict": {
+          "positions": {},
+          "cash": 200000.0
+        },
+        "balance": {
+          "positions": {},
+          "cash": 200000.0
+        },
+        "wide": {
+          "positions": {},
+          "cash": 200000.0
+        },
+        "linked": {
+          "positions": {},
+          "cash": 200000.0
+        },
+        "interval": {
+          "positions": {},
+          "cash": 200000.0
+        }
+      }
+    },
+    "gates": {
+      "5": {
+        "count": 5,
+        "mean": 0.08090007679437419,
+        "win": 0.8,
+        "allow": true
+      },
+      "10": {
+        "count": 10,
+        "mean": 0.045395838509237604,
+        "win": 0.6,
+        "allow": true
+      }
+    },
+    "simulation": {},
+    "recovered": []
+  },
+  "opening_plan": [
+    {
+      "strategy": "fb",
+      "route": "C1",
+      "code": "600058",
+      "name": "五矿发展",
+      "source": "FB_DUAL · C1",
+      "close": 8.36,
+      "min_fen": 795,
+      "max_fen": 819,
+      "gap_rule": "−5% 至 −2%",
+      "priority": "同档低开优先",
+      "exit": "T+2 收盘",
+      "status": ""
+    },
+    {
+      "strategy": "fb",
+      "route": "C1",
+      "code": "600120",
+      "name": "浙江东方",
+      "source": "FB_DUAL · C1",
+      "close": 4.77,
+      "min_fen": 454,
+      "max_fen": 467,
+      "gap_rule": "−5% 至 −2%",
+      "priority": "同档低开优先",
+      "exit": "T+2 收盘",
+      "status": ""
+    },
+    {
+      "strategy": "fb",
+      "route": "C1",
+      "code": "600392",
+      "name": "盛和资源",
+      "source": "FB_DUAL · C1",
+      "close": 15.65,
+      "min_fen": 1487,
+      "max_fen": 1533,
+      "gap_rule": "−5% 至 −2%",
+      "priority": "同档低开优先",
+      "exit": "T+2 收盘",
+      "status": ""
+    },
+    {
+      "strategy": "fb",
+      "route": "C1",
+      "code": "600868",
+      "name": "梅雁吉祥",
+      "source": "FB_DUAL · C1",
+      "close": 2.63,
+      "min_fen": 250,
+      "max_fen": 257,
+      "gap_rule": "−5% 至 −2%",
+      "priority": "同档低开优先",
+      "exit": "T+2 收盘",
+      "status": ""
+    },
+    {
+      "strategy": "fb",
+      "route": "C1",
+      "code": "603138",
+      "name": "海量数据",
+      "source": "FB_DUAL · C1",
+      "close": 14.33,
+      "min_fen": 1362,
+      "max_fen": 1404,
+      "gap_rule": "−5% 至 −2%",
+      "priority": "同档低开优先",
+      "exit": "T+2 收盘",
+      "status": ""
+    },
+    {
+      "strategy": "fb",
+      "route": "C1",
+      "code": "603906",
+      "name": "龙蟠科技",
+      "source": "FB_DUAL · C1",
+      "close": 14.91,
+      "min_fen": 1417,
+      "max_fen": 1461,
+      "gap_rule": "−5% 至 −2%",
+      "priority": "同档低开优先",
+      "exit": "T+2 收盘",
+      "status": ""
+    },
+    {
+      "strategy": "fb",
+      "route": "C1",
+      "code": "002235",
+      "name": "安妮股份",
+      "source": "FB_DUAL · C1",
+      "close": 7.26,
+      "min_fen": 690,
+      "max_fen": 711,
+      "gap_rule": "−5% 至 −2%",
+      "priority": "同档低开优先",
+      "exit": "T+2 收盘",
+      "status": ""
+    },
+    {
+      "strategy": "fb",
+      "route": "C1",
+      "code": "002645",
+      "name": "华宏科技",
+      "source": "FB_DUAL · C1",
+      "close": 13.54,
+      "min_fen": 1287,
+      "max_fen": 1326,
+      "gap_rule": "−5% 至 −2%",
+      "priority": "同档低开优先",
+      "exit": "T+2 收盘",
+      "status": ""
+    },
+    {
+      "strategy": "fb",
+      "route": "C1",
+      "code": "002702",
+      "name": "海欣食品",
+      "source": "FB_DUAL · C1",
+      "close": 5.17,
+      "min_fen": 492,
+      "max_fen": 506,
+      "gap_rule": "−5% 至 −2%",
+      "priority": "同档低开优先",
+      "exit": "T+2 收盘",
+      "status": ""
+    },
+    {
+      "strategy": "fb",
+      "route": "C1",
+      "code": "002882",
+      "name": "金龙羽",
+      "source": "FB_DUAL · C1",
+      "close": 21.02,
+      "min_fen": 1997,
+      "max_fen": 2059,
+      "gap_rule": "−5% 至 −2%",
+      "priority": "同档低开优先",
+      "exit": "T+2 收盘",
+      "status": ""
+    }
   ]
 }

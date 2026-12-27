@@ -19,6 +19,8 @@ import market_data
 import longhu_independent as lh
 from extra import fb_dual, n3_base, n3_candidates
 from paper import settle, write_csv
+import institution_v2 as inst
+from report_overview import overview
 
 STRATEGIES = {
     "v3": ("V3 动量突破", "开盘涨幅 −5% 至 +6%，涨跌停及停牌跳过；最多5只"),
@@ -141,13 +143,18 @@ def market_scans(day, days, add, needed):
         add("fb", error=str(exc))
 
 
+def verified_snapshot(day):
+    current = lh.fetch_snapshot(day)
+    time.sleep(15)
+    confirmed = lh.fetch_snapshot(day)
+    if lh.signature(current) != lh.signature(confirmed):
+        raise ValueError("两次披露快照不一致")
+    return confirmed
+
+
 def dragon_scans(day, previous, add):
     try:
-        current = lh.fetch_snapshot(day)
-        time.sleep(15)
-        confirmed = lh.fetch_snapshot(day)
-        if lh.signature(current) != lh.signature(confirmed):
-            raise ValueError("两次披露快照不一致")
+        confirmed = verified_snapshot(day)
         rows, skipped, audit = lh.screen(day, confirmed)
     except Exception as exc:
         for key in ("lh", "n3"):
@@ -160,7 +167,7 @@ def dragon_scans(day, previous, add):
     if not rows:
         add("lh", [], meta=disclosure_meta, provisional=bool(gaps))
         add("n3", [])
-        return
+        return confirmed, skipped
     n3_error = None
     try:
         last = lh.fetch_snapshot(previous)
@@ -183,6 +190,104 @@ def dragon_scans(day, previous, add):
         provisional=True)
     # Existing N3 positions continue to settle. New candidates enter only the base flow.
     add("n3", [])
+    return confirmed, skipped
+
+
+def v2_inputs(day, cal, source):
+    snapshot, skipped = source
+    codes = {str(r["SECURITY_CODE"]) for r in snapshot["buy"]
+             if str(r.get("SECURITY_CODE")).startswith(inst.MAIN)
+             and str(r.get("OPERATEDEPT_NAME")).strip() == "机构专用"}
+    codes.difference_update(r["code"] for r in skipped)
+    features = {}
+    today = None
+    loaded = set()
+    history = {c: [] for c in codes}
+    # Do not compress known missing market sessions into the 5-day return.
+    for span in (10, 30, 120):
+        first = cal.session_offset(day, 1-span)
+        days = [d.date().isoformat() for d in cal.sessions_in_range(first, day)
+                if d.date().isoformat() not in loaded]
+        missing = package(days)
+        if missing:
+            raise ValueError("机构日线缺失 " + ", ".join(sorted(missing)))
+        for d in reversed(days):
+            quotes = bars(d)
+            if d == day:
+                today = quotes
+            for c, rows in history.items():
+                rows.insert(0, quotes.get(c))
+        loaded.update(days)
+        for c, rows in list(history.items()):
+            f = inst.make_features(rows)
+            if f:
+                features[c] = f
+                del history[c]
+            elif not inst.usable(rows[-1]) or inst.blocked_name(rows[-1]["name"]):
+                del history[c]
+        if not history:
+            break
+    screen = inst.scan(day, snapshot, features, skipped)
+    return screen, today
+
+
+def v2_actions(previous, day, quotes):
+    # Only fetch on an ex-right reference change in a held name.
+    changed = {c for account in previous["tracker"]["accounts"].values()
+               for c, p in account["positions"].items()
+               if inst.usable(quotes.get(c)) and abs(p["mark"]-quotes[c]["prev_close"])>.0051}
+    if not changed:
+        return {}
+    try:
+        params = {"reportName": "RPT_SHAREBONUS_DET", "columns": "ALL", "pageSize": 500,
+                  "pageNumber": 1, "filter": f"(EX_DIVIDEND_DATE='{day}')"}
+        response = requests.get(lh.ENDPOINT, params=params, timeout=12)
+        response.raise_for_status()
+        result = response.json()["result"]
+        hits = {}
+        for r in result["data"]:
+            c = r["SECURITY_CODE"]
+            if (c in changed and str(r.get("EX_DIVIDEND_DATE"))[:10]==day
+                    and str(r.get("NOTICE_DATE") or "9999")[:10]<=day):
+                values = [r.get(k) or 0 for k in ("PRETAX_BONUS_RMB","BONUS_RATIO","IT_RATIO")]
+                if all(lh.number(v, True) for v in values) and any(values):
+                    hits.setdefault(c, []).append(r)
+        return {code: rows[0] for code, rows in hits.items() if len(rows)==1}
+    except (requests.RequestException, KeyError, TypeError, ValueError):
+        # Incomplete data use the marked reference-price proxy, not a silent zero.
+        return {}
+
+
+def v2_plan(day, cal, source):
+    # Always start from an earlier close. A rerun never replays the same fills twice.
+    # Recover missing sessions in memory without overwriting old reports.
+    if day < inst.ANCHOR:
+        raise ValueError("早于机构 V2 起始日")
+    previous, missing = None, [day]
+    while missing[-1] > inst.ANCHOR:
+        d = cal.previous_session(missing[-1]).date().isoformat()
+        saved = read(REPORTS / f"{d}.json", {})
+        prior = saved.get("institution_v2", {})
+        if prior.get("tracker") and not prior.get("error") and prior.get("date")==d:
+            previous = prior
+            break
+        missing.append(d)
+    for d in reversed(missing):
+        if d == day:
+            if source is None:
+                raise ValueError("机构披露尚未核验")
+            data = source
+        else:
+            snap = verified_snapshot(d)
+            data = snap, lh.screen(d,snap)[1]
+        screen, quotes = v2_inputs(d,cal,data)
+        if previous is None:
+            state, records = inst.initial_state(), {}
+        else:
+            state, records = inst.advance(previous, d, quotes, v2_actions(previous,d,quotes))
+        previous = inst.attach(screen, state, records)
+    previous["recovered"] = list(reversed(missing[1:]))
+    return previous
 
 
 def add_volume_tags(section, days, package):
@@ -228,7 +333,7 @@ def add_volume_tags(section, days, package):
 def audit_lines(key, section):
     meta = section["meta"]
     if key == "v3" and "raw_candidates" in meta:
-        yield "排序：触发项数降序，其次信号日涨幅降序，再按股票代码升序。展示三项全中及两项前3。"
+        yield "排序：触发项数降序，其次信号日涨幅降序，再按股票代码升序。上方预选表列出通过门控的候选，本节仅展示三项全中及两项前 3。"
         allowed = meta.get("gate_allow")
         gate = "通过" if allowed else "门控待核验" if allowed is None else "门控拦截"
         if allowed is not None:
@@ -303,10 +408,7 @@ def priority(key, row):
     return f"{kind}，位置 {row['pos60_med']:.3f}，同档待开盘缺口排序"
 
 
-def publish(plan, book, note):
-    day = plan["date"]
-    lines = [f"# {day} 盘后策略预案", "", f"次一交易日：{plan['next_session']}。{note}", "",
-             "买点均为条件计划。逐笔成交为模拟。", ""]
+def render(plan, book, note=""):
     gaps = []
     for key, section in plan["strategies"].items():
         meta = section.get("meta", {})
@@ -316,14 +418,26 @@ def publish(plan, book, note):
             gaps.append(f"{STRATEGIES[key][0]}：部分数据待核验，候选暂定")
         for row in meta.get("data_gaps", []):
             gaps.append(f"龙虎榜 {row['code']} {row.get('name', '')}：{row['reason']}")
+    v2 = plan.get("institution_v2", {})
+    if v2.get("error") or v2.get("retry_error"):
+        gaps.append("机构 V2 待核验 " + (v2.get("error") or v2["retry_error"]))
+    for issue in v2.get("issues", []):
+        gaps.append(f"机构 V2 隔离 {issue['code']} · {issue['why']}")
+    if v2.get("recovered"):
+        gaps.append("机构模拟账本依据历史披露补算 " + "、".join(v2["recovered"]))
+    estimates = {x["code"] for record in v2.get("simulation",{}).values()
+                 for x in record["exits"] if x.get("adjustment_source")=="参考前收差额估算"}
+    if estimates:
+        gaps.append("机构除权按参考前收差额估算 " + "、".join(sorted(estimates)))
     plan["data_gaps"] = gaps
-    lines += ["## 数据完整性", "", f"扫描时间：{plan['updated_at']}。"]
+    lines = overview(plan,book,note)
+    lines += [f"原始扫描时间 {plan['updated_at']}。", ""]
     lines += [f"- {item}" for item in gaps] if gaps else ["当前检查未发现数据缺口。"]
-    lines += ["龙虎榜两次快照一致不代表全天披露已完成；后续定时补扫待核验项。", ""]
+    lines += ["", "龙虎榜快照一致仍可能有迟报，后续定时补扫待核验项。", ""]
     for key in ("lh", "v3", "s2", "bf", "fb"):
         name, rule = STRATEGIES[key]
         section = plan["strategies"][key]
-        lines += [f"## {name}", "", f"次日买点：{rule}。", ""]
+        lines += [f"### {name}", "", f"次日条件为{rule}。", ""]
         if section.get("error"):
             lines += [f"数据待核验：{section['error']}", ""]
         else:
@@ -343,7 +457,12 @@ def publish(plan, book, note):
         if positions:
             lines += ["持仓：" + "、".join(f"{code}（{p['due']} 到期）"
                                             for code, p in positions.items()), ""]
-    md = "\n".join(lines)
+    return "\n".join(lines).rstrip()+"\n"
+
+
+def publish(plan, book, note):
+    day = plan["date"]
+    md = render(plan, book, note)
     (REPORTS / f"{day}.md").write_text(md, encoding="utf8")
     (REPORTS / "latest.md").write_text(md, encoding="utf8")
     write(REPORTS / f"{day}.json", plan)
@@ -396,9 +515,10 @@ def main():
                                        error=error, provisional=provisional)
 
     previous = cal.previous_session(day).date().isoformat()
-    refresh_dragon = needs("lh")
-    if refresh_dragon:
-        dragon_scans(day, previous, add)
+    v2 = plan.get("institution_v2", {})
+    refresh_dragon = needs("lh") or not v2.get("tracker") or bool(
+        v2.get("error") or v2.get("retry_error") or v2.get("issues"))
+    source = dragon_scans(day, previous, add) if refresh_dragon else None
     # Keep the legacy strategy key for paper settlement, with no new N3 entries.
     plan["strategies"]["n3"] = dict(candidates=[], meta={}, error=None, provisional=False)
     needed = {key for key in ("v3", "s2", "bf", "fb") if needs(key)}
@@ -420,6 +540,15 @@ def main():
     except Exception as exc:
         for key in needed:
             add(key, error=str(exc))
+
+    if refresh_dragon:
+        try:
+            plan["institution_v2"] = v2_plan(day,cal,source)
+        except Exception as exc:
+            if v2.get("tracker") and not v2.get("error"):
+                v2["retry_error"] = str(exc)
+            else:
+                plan["institution_v2"] = dict(date=day,error=str(exc),candidates=[])
 
     # Reprocess a pending market session before advancing past it.
     if book["last_session"] != day:

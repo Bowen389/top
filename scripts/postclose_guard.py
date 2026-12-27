@@ -23,6 +23,10 @@ def needs_scan(now, plan, book):
             return True
     except (KeyError, TypeError, ValueError):
         return True
+    v2 = plan.get("institution_v2", {})
+    if day >= "2026-12-25" and (not v2.get("tracker") or v2.get("error") or
+                                  v2.get("retry_error") or v2.get("issues")):
+        return True
     for key in KEYS:
         section = plan.get('strategies', {}).get(key)
         if not isinstance(section, dict) or section.get('error') or section.get('provisional'):
