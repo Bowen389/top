@@ -3,7 +3,23 @@
   "next_session": "2026-12-29",
   "strategies": {
     "lh": {
-      "candidates": [],
+      "candidates": [
+        {
+          "date": "2026-12-28",
+          "code": "688257",
+          "name": "新锐股份",
+          "close": 31.82,
+          "gain_pct": 15.583,
+          "trade_id": "100472737",
+          "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
+          "qualifying_amount_yuan": 46217493.76,
+          "reason": "institution_buy_sum_gt20m",
+          "n3_tag": "N3",
+          "volume_tag": "未通过：量比≥3",
+          "volume_ratio_20": 3.7011666534295546,
+          "low_multiple_120": 1.2743291950340416
+        }
+      ],
       "meta": {
         "isolated_rows": [
           {
@@ -15,11 +31,6 @@
             "code": "000892",
             "name": "ST欢瑞",
             "reason": "ST excluded"
-          },
-          {
-            "code": "002045",
-            "name": "国光电器",
-            "reason": "incomplete seat rows: sell"
           },
           {
             "code": "002306",
@@ -112,11 +123,6 @@
             "reason": "ST excluded"
           },
           {
-            "code": "605208",
-            "name": "永茂泰",
-            "reason": "incomplete seat rows: sell"
-          },
-          {
             "code": "688066",
             "name": "*ST航图",
             "reason": "ST excluded"
@@ -125,11 +131,6 @@
             "code": "688130",
             "name": "*ST晶华",
             "reason": "ST excluded"
-          },
-          {
-            "code": "688257",
-            "name": "新锐股份",
-            "reason": "incomplete seat rows: sell"
           },
           {
             "code": "920974",
@@ -144,8 +145,8 @@
             "name": "神州信息",
             "close": 14.14,
             "gain_pct": 10.0389,
-            "trade_id": "100472255",
-            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
+            "trade_id": "100472282",
+            "disclosure_reason": "日振幅值达到15%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -155,8 +156,8 @@
             "name": "神州信息",
             "close": 14.14,
             "gain_pct": 10.0389,
-            "trade_id": "100472282",
-            "disclosure_reason": "日振幅值达到15%的前5只证券",
+            "trade_id": "100472255",
+            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -166,8 +167,8 @@
             "name": "西安饮食",
             "close": 7.88,
             "gain_pct": -9.0069,
-            "trade_id": "100472258",
-            "disclosure_reason": "日换手率达到20%的前5只证券",
+            "trade_id": "100472292",
+            "disclosure_reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券",
             "qualifying_amount_yuan": null,
             "reason": "gain_below_5pct"
           },
@@ -177,8 +178,8 @@
             "name": "西安饮食",
             "close": 7.88,
             "gain_pct": -9.0069,
-            "trade_id": "100472292",
-            "disclosure_reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券",
+            "trade_id": "100472258",
+            "disclosure_reason": "日换手率达到20%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "gain_below_5pct"
           },
@@ -201,6 +202,28 @@
             "gain_pct": 10.0075,
             "trade_id": "100472293",
             "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-28",
+            "code": "002045",
+            "name": "国光电器",
+            "close": 12.83,
+            "gain_pct": 10.0343,
+            "trade_id": "100472273",
+            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-28",
+            "code": "002045",
+            "name": "国光电器",
+            "close": 12.83,
+            "gain_pct": 10.0343,
+            "trade_id": "100472289",
+            "disclosure_reason": "日换手率达到20%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -419,8 +442,8 @@
             "name": "浙江东方",
             "close": 5.25,
             "gain_pct": 10.0629,
-            "trade_id": "100472804",
-            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
+            "trade_id": "100472797",
+            "disclosure_reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
             "qualifying_amount_yuan": null,
             "reason": "no_qualifying_institution_buy"
           },
@@ -430,8 +453,8 @@
             "name": "浙江东方",
             "close": 5.25,
             "gain_pct": 10.0629,
-            "trade_id": "100472797",
-            "disclosure_reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
+            "trade_id": "100472804",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
             "qualifying_amount_yuan": null,
             "reason": "no_qualifying_institution_buy"
           },
@@ -646,6 +669,17 @@
           },
           {
             "date": "2026-12-28",
+            "code": "605208",
+            "name": "永茂泰",
+            "close": 11.66,
+            "gain_pct": -10.0309,
+            "trade_id": "100472806",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
+            "qualifying_amount_yuan": null,
+            "reason": "gain_below_5pct"
+          },
+          {
+            "date": "2026-12-28",
             "code": "605255",
             "name": "天普股份",
             "close": 24.64,
@@ -668,6 +702,21 @@
           },
           {
             "date": "2026-12-28",
+            "code": "688257",
+            "name": "新锐股份",
+            "close": 31.82,
+            "gain_pct": 15.583,
+            "trade_id": "100472737",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
+            "qualifying_amount_yuan": 46217493.76,
+            "reason": "institution_buy_sum_gt20m",
+            "n3_tag": "N3",
+            "volume_tag": "未通过：量比≥3",
+            "volume_ratio_20": 3.7011666534295546,
+            "low_multiple_120": 1.2743291950340416
+          },
+          {
+            "date": "2026-12-28",
             "code": "688635",
             "name": "长进光子",
             "close": 157.27,
@@ -680,24 +729,9 @@
         ],
         "data_gaps": [
           {
-            "code": "002045",
-            "name": "国光电器",
-            "reason": "incomplete seat rows: sell"
-          },
-          {
             "code": "600135",
             "name": "乐凯胶片",
             "reason": "missing or unexpected disclosure groups: sell"
-          },
-          {
-            "code": "605208",
-            "name": "永茂泰",
-            "reason": "incomplete seat rows: sell"
-          },
-          {
-            "code": "688257",
-            "name": "新锐股份",
-            "reason": "incomplete seat rows: sell"
           }
         ],
         "source_counts": {
@@ -705,7 +739,8 @@
           "buy": 390,
           "sell": 385
         },
-        "disclosure_note": "两次快照一致不代表交易所当天全部披露已完成"
+        "disclosure_note": "两次快照一致不代表交易所当天全部披露已完成",
+        "n3_error": null
       },
       "error": null,
       "provisional": true
@@ -1473,7 +1508,7 @@
       "provisional": false
     }
   },
-  "updated_at": "2026-12-28T18:01:20.585412+08:00",
+  "updated_at": "2026-12-29T03:58:15.999134+08:00",
   "institution_v2": {
     "date": "2026-12-28",
     "candidates": [
@@ -1669,10 +1704,7 @@
   },
   "data_gaps": [
     "龙虎榜机构席位：部分数据待核验，候选暂定",
-    "龙虎榜 002045 国光电器：incomplete seat rows: sell",
-    "龙虎榜 600135 乐凯胶片：missing or unexpected disclosure groups: sell",
-    "龙虎榜 605208 永茂泰：incomplete seat rows: sell",
-    "龙虎榜 688257 新锐股份：incomplete seat rows: sell"
+    "龙虎榜 600135 乐凯胶片：missing or unexpected disclosure groups: sell"
   ],
   "opening_plan": [
     {
@@ -1697,6 +1729,20 @@
       ],
       "resting": [],
       "held": []
+    },
+    {
+      "strategy": "lh",
+      "route": "lh",
+      "code": "688257",
+      "name": "新锐股份",
+      "source": "原龙虎榜 · N3",
+      "close": 31.82,
+      "min_fen": 2547,
+      "max_fen": 3817,
+      "gap_rule": "避开涨跌停",
+      "priority": "第 1 · 暂定，待复核",
+      "exit": "T+2 收盘",
+      "status": ""
     },
     {
       "strategy": "bf",
