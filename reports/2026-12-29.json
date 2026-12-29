@@ -38,16 +38,6 @@
             "reason": "ST excluded"
           },
           {
-            "code": "002269",
-            "name": "美邦服饰",
-            "reason": "incomplete seat rows: sell"
-          },
-          {
-            "code": "003016",
-            "name": "欣贺股份",
-            "reason": "incomplete seat rows: sell"
-          },
-          {
             "code": "200012",
             "name": "南玻B",
             "reason": "outside 0/6 code scope"
@@ -236,8 +226,8 @@
             "name": "秦川机床",
             "close": 16.08,
             "gain_pct": 9.9863,
-            "trade_id": "100473148",
-            "disclosure_reason": "日振幅值达到15%的前5只证券",
+            "trade_id": "100473156",
+            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -247,8 +237,8 @@
             "name": "秦川机床",
             "close": 16.08,
             "gain_pct": 9.9863,
-            "trade_id": "100473156",
-            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
+            "trade_id": "100473148",
+            "disclosure_reason": "日振幅值达到15%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -324,8 +314,8 @@
             "name": "东方海洋",
             "close": 6.79,
             "gain_pct": 6.9291,
-            "trade_id": "100473163",
-            "disclosure_reason": "日换手率达到20%的前5只证券",
+            "trade_id": "100473162",
+            "disclosure_reason": "日振幅值达到15%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -335,8 +325,8 @@
             "name": "东方海洋",
             "close": 6.79,
             "gain_pct": 6.9291,
-            "trade_id": "100473162",
-            "disclosure_reason": "日振幅值达到15%的前5只证券",
+            "trade_id": "100473163",
+            "disclosure_reason": "日换手率达到20%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -368,8 +358,8 @@
             "name": "天融信",
             "close": 10.25,
             "gain_pct": 9.9785,
-            "trade_id": "100473125",
-            "disclosure_reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+            "trade_id": "100473141",
+            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -379,10 +369,21 @@
             "name": "天融信",
             "close": 10.25,
             "gain_pct": 9.9785,
-            "trade_id": "100473141",
-            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
+            "trade_id": "100473125",
+            "disclosure_reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-29",
+            "code": "002269",
+            "name": "美邦服饰",
+            "close": 0.45,
+            "gain_pct": -10,
+            "trade_id": "100473151",
+            "disclosure_reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "gain_below_5pct"
           },
           {
             "date": "2026-12-29",
@@ -423,8 +424,8 @@
             "name": "榕基软件",
             "close": 6.91,
             "gain_pct": -0.4323,
-            "trade_id": "100473129",
-            "disclosure_reason": "日振幅值达到15%的前5只证券",
+            "trade_id": "100473169",
+            "disclosure_reason": "日换手率达到20%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -434,8 +435,8 @@
             "name": "榕基软件",
             "close": 6.91,
             "gain_pct": -0.4323,
-            "trade_id": "100473169",
-            "disclosure_reason": "日换手率达到20%的前5只证券",
+            "trade_id": "100473129",
+            "disclosure_reason": "日振幅值达到15%的前5只证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -490,6 +491,17 @@
             "close": 25.85,
             "gain_pct": 10,
             "trade_id": "100473166",
+            "disclosure_reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+            "qualifying_amount_yuan": null,
+            "reason": "institution_on_sell_side"
+          },
+          {
+            "date": "2026-12-29",
+            "code": "003016",
+            "name": "欣贺股份",
+            "close": 6.92,
+            "gain_pct": 10.0159,
+            "trade_id": "100473152",
             "disclosure_reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
@@ -720,8 +732,8 @@
             "name": "永信至诚",
             "close": 19.07,
             "gain_pct": 20.0126,
-            "trade_id": "100473734",
-            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
+            "trade_id": "100473718",
+            "disclosure_reason": "有价格涨跌幅限制的连续3个交易日内收盘价格涨幅偏离值累计达到30%的证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -731,8 +743,8 @@
             "name": "永信至诚",
             "close": 19.07,
             "gain_pct": 20.0126,
-            "trade_id": "100473718",
-            "disclosure_reason": "有价格涨跌幅限制的连续3个交易日内收盘价格涨幅偏离值累计达到30%的证券",
+            "trade_id": "100473734",
+            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
             "qualifying_amount_yuan": null,
             "reason": "institution_on_sell_side"
           },
@@ -753,17 +765,6 @@
             "name": "盛邦安全",
             "close": 36.84,
             "gain_pct": 20,
-            "trade_id": "100473740",
-            "disclosure_reason": "有价格涨跌幅限制的日换手率达到30%的前五只证券",
-            "qualifying_amount_yuan": 21969535.35,
-            "reason": "institution_buy_sum_gt20m"
-          },
-          {
-            "date": "2026-12-29",
-            "code": "688651",
-            "name": "盛邦安全",
-            "close": 36.84,
-            "gain_pct": 20,
             "trade_id": "100473727",
             "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
             "qualifying_amount_yuan": 21969535.35,
@@ -772,20 +773,20 @@
             "volume_tag": "符合量价",
             "volume_ratio_20": 1.5082203005752968,
             "low_multiple_120": 2.375241779497099
-          }
-        ],
-        "data_gaps": [
-          {
-            "code": "002269",
-            "name": "美邦服饰",
-            "reason": "incomplete seat rows: sell"
           },
           {
-            "code": "003016",
-            "name": "欣贺股份",
-            "reason": "incomplete seat rows: sell"
+            "date": "2026-12-29",
+            "code": "688651",
+            "name": "盛邦安全",
+            "close": 36.84,
+            "gain_pct": 20,
+            "trade_id": "100473740",
+            "disclosure_reason": "有价格涨跌幅限制的日换手率达到30%的前五只证券",
+            "qualifying_amount_yuan": 21969535.35,
+            "reason": "institution_buy_sum_gt20m"
           }
         ],
+        "data_gaps": [],
         "source_counts": {
           "overview": 93,
           "buy": 479,
@@ -795,7 +796,7 @@
         "n3_error": null
       },
       "error": null,
-      "provisional": true
+      "provisional": false
     },
     "n3": {
       "candidates": [],
@@ -1457,7 +1458,7 @@
       "provisional": false
     }
   },
-  "updated_at": "2026-12-29T18:01:03.827352+08:00",
+  "updated_at": "2026-12-30T01:09:51.526480+08:00",
   "institution_v2": {
     "date": "2026-12-29",
     "candidates": [
@@ -1681,11 +1682,7 @@
     },
     "recovered": []
   },
-  "data_gaps": [
-    "龙虎榜机构席位：部分数据待核验，候选暂定",
-    "龙虎榜 002269 美邦服饰：incomplete seat rows: sell",
-    "龙虎榜 003016 欣贺股份：incomplete seat rows: sell"
-  ],
+  "data_gaps": [],
   "opening_plan": [
     {
       "strategy": "institution_v2",
@@ -1743,7 +1740,7 @@
       "min_fen": 2948,
       "max_fen": 4420,
       "gap_rule": "避开涨跌停",
-      "priority": "第 1 · 暂定，待复核",
+      "priority": "第 1",
       "exit": "T+2 收盘",
       "status": ""
     },
