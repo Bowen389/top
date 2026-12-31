@@ -19,6 +19,9 @@ def price_band(route, row, ref=None):
         raise ValueError("无有效收盘价")
     down, up = board_limits(row["code"], ref)
     lo, hi = down + 1, up - 1
+    if route in ("D1-1", "D1-2", "D1-3"):
+        lo = max(lo, cents(ref, ROUND_FLOOR)+1)
+        return (lo, hi) if lo <= hi else None
     if route in ("S", "Z"):
         lo = max(lo, cents(ref, ROUND_CEILING))
     elif route in ("B", "W"):

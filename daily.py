@@ -20,6 +20,7 @@ import longhu_independent as lh
 from extra import fb_dual, n3_base, n3_candidates
 from paper import settle, write_csv
 import institution_v2 as inst
+import d1_paper
 from report_overview import overview
 
 STRATEGIES = {
@@ -460,9 +461,49 @@ def render(plan, book, note=""):
     return "\n".join(lines).rstrip()+"\n"
 
 
+def d1_plan(plan, cal):
+    """Walk from the last successful dated close, never from today's retry."""
+    day = plan["date"]
+    if day < d1_paper.ANCHOR:
+        return None
+    pending = [plan]
+    while True:
+        d = cal.previous_session(pending[-1]["date"]).date().isoformat()
+        saved = read(REPORTS / f"{d}.json", {"date": d})
+        state = saved.get("d1_paper")
+        prior = saved.get("institution_v2", {})
+        if state and not state.get("error") and state.get("date") == d:
+            break
+        if d == inst.ANCHOR:
+            state = d1_paper.blank(d)
+            break
+        if d < inst.ANCHOR:
+            raise ValueError("找不到机构模拟起点")
+        pending.append(saved)
+    for item in reversed(pending):
+        d = item["date"]
+        today = item.get("institution_v2", {})
+        if not today.get("tracker") or today.get("error"):
+            if d == day:
+                raise ValueError("等待机构披露核验")
+            snap = verified_snapshot(d)
+            today = v2_plan(d, cal, (snap, lh.screen(d, snap)[1]))
+        if prior.get("date") != state["date"] or today.get("date") != d:
+            raise ValueError("机构快照不连续")
+        market_data.package(d)
+        quotes = bars(d)
+        actions = v2_actions({"tracker":{"accounts":{"d1":state}}}, d, quotes)
+        state = d1_paper.advance(state, prior, today, quotes, actions)
+        prior = today
+    return state
+
+
 def publish(plan, book, note):
     day = plan["date"]
     md = render(plan, book, note)
+    if plan.get("d1_paper"):
+        md = md.replace("## 策略参数与今日状态", "[精选＋D1 模拟仓及近半年明细](#精选d1-独立模拟仓)\n\n## 策略参数与今日状态", 1)
+        md += d1_paper.render(plan)
     (REPORTS / f"{day}.md").write_text(md, encoding="utf8")
     (REPORTS / "latest.md").write_text(md, encoding="utf8")
     write(REPORTS / f"{day}.json", plan)
@@ -565,6 +606,11 @@ def main():
                 book["last_session"] = d
         except Exception as exc:
             note = f"模拟账本待更新：{exc}"
+    try:
+        plan["d1_paper"] = d1_plan(plan, cal)
+    except Exception as exc:
+        plan["d1_paper"] = {"error": str(exc)}
+        print("D1 模拟待补算", exc)
     publish(plan, book, note)
 
 
