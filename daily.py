@@ -21,6 +21,7 @@ from extra import fb_dual, n3_base, n3_candidates
 from paper import settle, write_csv
 import institution_v2 as inst
 import d1_paper
+import d60_paper
 from report_overview import overview
 
 STRATEGIES = {
@@ -430,6 +431,9 @@ def render(plan, book, note=""):
                  for x in record["exits"] if x.get("adjustment_source")=="参考前收差额估算"}
     if estimates:
         gaps.append("机构除权按参考前收差额估算 " + "、".join(sorted(estimates)))
+    overnight = plan.get("d60_paper") or {}
+    if overnight.get("error") or overnight.get("retry_error"):
+        gaps.append("尾盘 D60 待补算 " + (overnight.get("error") or overnight["retry_error"]))
     plan["data_gaps"] = gaps
     lines = overview(plan,book,note)
     lines += [f"原始扫描时间 {plan['updated_at']}。", ""]
@@ -498,12 +502,45 @@ def d1_plan(plan, cal):
     return state
 
 
+def update_d60(plan, cal):
+    day = plan["date"]
+    if day < d60_paper.ANCHOR:
+        return
+    old = plan.get("d60_paper") or {}
+    def prior(d):
+        return read(REPORTS / f"{d}.json", {}).get("d60_paper")
+    try:
+        state = d60_paper.run(day, cal, prior, package, market_data.ROOT)
+        json.dumps(state, allow_nan=False)
+        plan["d60_paper"] = state
+    except Exception as exc:
+        if old.get("date") == day and old.get("version") == d60_paper.VERSION and not old.get("error"):
+            plan["d60_paper"] = dict(old, retry_error=str(exc))
+        else:
+            plan["d60_paper"] = dict(date=day, error=str(exc))
+        print("尾盘 D60 待补算", exc)
+
+
+def attach_d60(md, plan):
+    s = plan.get("d60_paper")
+    if not s:
+        return md
+    try:
+        section = d60_paper.render(s)
+    except Exception as exc:
+        section = f"\n## 尾盘隔夜 D60 模拟仓\n\n展示待核验 · {exc}\n"
+    heading = "## 策略参数与今日状态"
+    link = "[尾盘隔夜 D60 模拟仓及近半年明细](#尾盘隔夜-d60-模拟仓)"
+    return md.replace(heading, link + "\n\n" + heading, 1) + section
+
+
 def publish(plan, book, note):
     day = plan["date"]
     md = render(plan, book, note)
     if plan.get("d1_paper"):
         md = md.replace("## 策略参数与今日状态", "[精选＋D1 模拟仓及近半年明细](#精选d1-独立模拟仓)\n\n## 策略参数与今日状态", 1)
         md += d1_paper.render(plan)
+    md = attach_d60(md, plan)
     (REPORTS / f"{day}.md").write_text(md, encoding="utf8")
     (REPORTS / "latest.md").write_text(md, encoding="utf8")
     write(REPORTS / f"{day}.json", plan)
@@ -611,6 +648,7 @@ def main():
     except Exception as exc:
         plan["d1_paper"] = {"error": str(exc)}
         print("D1 模拟待补算", exc)
+    update_d60(plan, cal)
     publish(plan, book, note)
 
 
