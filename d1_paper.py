@@ -27,7 +27,7 @@ def plans(state, screen):
                for r in screen["candidates"] if "n5" in r["active"]]
     delayed = []
     for w in state["watch"]:
-        if -.03 <= round(w["level"]-1, 7) <= 0:
+        if w["age"] in (1, 3) and -.03 <= round(w["level"]-1, 7) <= 0:
             tag = "D1-"+str(w["age"])
             delayed.append(dict(w, tag=tag, source=tag+"·"+w["branch"]))
     delayed.sort(key=lambda r:(r["age"], "SBWZ".index(r["branch"]), -r["rank_amount"], r["code"]))
@@ -44,9 +44,7 @@ def advance(previous, prior, today, quotes, actions=None):
     primary, delayed = plans(previous, prior)
     eligible = {r["code"] for r in prior["candidates"]
                 if r["active"] and qualified(r, quotes.get(r["code"]))}
-    # A fresh T+2 qualification excludes this event. A qualified T+3
-    # gap consumes its T+4 retry even when the limit order never fills.
-    drop = set()
+    # Day two stays on watch without consuming a day-three opportunity.
     queue = {}
     for r in primary:
         if qualified(r, quotes.get(r["code"])):
@@ -56,8 +54,6 @@ def advance(previous, prior, today, quotes, actions=None):
         q = quotes.get(c)
         if c in eligible:
             continue
-        if r["age"] == 2 and q and q["open"] > q["prev_close"] > 0:
-            drop.add((c, r["origin"]))
         if qualified(r, q):
             queue.setdefault(c, r)
     old = deepcopy(state["positions"])
@@ -81,7 +77,7 @@ def advance(previous, prior, today, quotes, actions=None):
     for w in previous["watch"]:
         c = w["code"]
         q = quotes.get(c)
-        if (w["age"] >= 3 or c in busy or (c,w["origin"]) in drop
+        if (w["age"] >= 3 or c in busy
                 or (w["age"] == 1 and c in eligible)
                 or not inst.usable(q) or inst.blocked_name(q["name"])):
             continue
@@ -115,8 +111,8 @@ def render(plan):
     # Closed dividends are tracked outside buying power by the V2 matcher.
     equity += sum(t["adjustment"] for t in s["trades"])
     lines += [f'截至 {s["date"]} · 现金 {s["cash"]:,.2f} 元 · 权益 {equity:,.2f} 元 · 模拟收益 {equity/CAPITAL-1:+.2%} · 持仓 {len(positions)}/5 · 已平 {len(s["trades"])} 笔', "",
-              "2026-12-30 收盘独立起账 20 万元。历史回放截至 12-25，123 笔，收益 +47.15%，回撤 −3.89%，夏普 3.14。历史盈亏不计入模拟本金。", "",
-              "精选优先。七版漏单观察 1～3 日，累计 −3%～0% 后严格高开。次日原七版命中优先，同股不重复。每笔最多 2 万元，每天最多 2 单。按开盘价挂单，日低严格跌破才成交，下一交易日收盘退出，跌停或停牌顺延。", "",
+              "2026-12-30 收盘独立起账 20 万元。2027-01-04 起只保留精选、D1-1、D1-3。新规则回放截至 2026-12-25，112 笔，收益 +45.68%，回撤 −4.02%，夏普 3.09。历史盈亏不计入模拟本金。", "",
+              "精选优先。七版漏单仅在观察满 1 天或 3 天时核对，满 2 天只跟踪，不下模拟单。累计 −3%～0% 后严格高开。次日原七版命中优先，同股不重复。每笔最多 2 万元，每天最多 2 单。按开盘价挂单，日低严格跌破才成交，下一交易日收盘退出，跌停或停牌顺延。", "",
               "### 下次开盘核对", "", "| 代码 · 名称 | 来源 | 上榜日 | 预计开盘区间（元） |", "|---|---|---|---|"]
     primary, delayed = plans(s, plan["institution_v2"])
     for r in primary+delayed:
@@ -127,7 +123,7 @@ def render(plan):
         lines.append("| 暂无 | — | — | — |")
     lines += ["", "按当日收盘估算，次日按参考前收重算。候选可与原策略重合。", ""]
     for w in s["watch"]:
-        lines.append(f'- 观察第 {w["age"]} 日 · {w["code"]} {w["name"]} · {w["origin"]} {w["branch"]} · 累计 {w["level"]-1:+.2%}' + (" · 曾收高 ≥7%，留意回落" if w["peak"] >= 1.07 else ""))
+        lines.append(f'- 观察第 {w["age"]} 日{("（仅跟踪）" if w["age"] == 2 else "")} · {w["code"]} {w["name"]} · {w["origin"]} {w["branch"]} · 累计 {w["level"]-1:+.2%}' + (" · 曾收高 ≥7%，留意回落" if w["peak"] >= 1.07 else ""))
     for o in s["orders"]:
         lines.append(f'- 今日委托 {o["source"]} {o["code"]} {o["name"]} {o["price"]:.2f} 元 · '+("成交" if o["filled"] else "未成交"))
     for o in positions.values():
@@ -138,7 +134,7 @@ def render(plan):
     # Current month and the five preceding calendar months.
     month = day.year*12+day.month-1-5
     start = f"{month//12:04}-{month%12+1:02}-01"
-    with Path(__file__).with_name("d1_history.csv").open(encoding="utf8") as file:
+    with Path(__file__).with_name("d1_13_history.csv").open(encoding="utf8") as file:
         rows = [dict(r,kind="回放") for r in csv.DictReader(file)]
     rows.extend(dict(r,kind="模拟") for r in s["trades"])
     rows = [r for r in rows if start <= r["entry"] <= s["date"]]
